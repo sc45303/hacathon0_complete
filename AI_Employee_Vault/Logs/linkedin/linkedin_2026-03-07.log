@@ -1,0 +1,9 @@
+2026-03-07 23:32:01,769 - LinkedInAutomation - INFO - LinkedIn Automation initialized
+2026-03-07 23:32:01,779 - LinkedInAutomation - INFO - Generating new LinkedIn post...
+2026-03-07 23:32:02,052 - LinkedInAutomation - INFO - Generated post: 457 chars, type: thought_leadership
+2026-03-07 23:32:02,086 - LinkedInAutomation - INFO - Post scheduled with ID: post_20260307_233202
+2026-03-07 23:32:14,644 - LinkedInAutomation - INFO - LinkedIn Automation initialized
+2026-03-07 23:32:14,676 - LinkedInAutomation - INFO - Posting scheduled content: post_20260305_233437
+2026-03-07 23:32:14,677 - LinkedInAutomation - INFO - Logging in to LinkedIn...
+2026-03-07 23:33:39,564 - LinkedInAutomation - ERROR - Could not click Post button: Timeout 30000ms exceeded.
+2026-03-07 23:33:39,581 - LinkedInAutomation - INFO - Posting scheduled content: post_20260305_233524

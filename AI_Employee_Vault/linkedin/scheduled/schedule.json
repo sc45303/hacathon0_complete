@@ -1,0 +1,63 @@
+[
+  {
+    "id": "post_20260305_233437",
+    "content": "The problem with w vs our solution...\n\nError: [WinError 2] The system cannot find the file specified\n\n#LinkedIn #Success #Product #APIdesignandmicroservicesExpert #Tech",
+    "metadata": {
+      "content_type": "product",
+      "topic": "API design and microservices",
+      "generated_at": "2026-03-05T23:34:37.380214"
+    },
+    "scheduled_for": "2026-03-06T09:00:00",
+    "status": "failed",
+    "created_at": "2026-03-05T23:34:37.380647",
+    "error": "Posting failed",
+    "failed_at": "2026-03-07T23:33:39.575840"
+  },
+  {
+    "id": "post_20260305_233524",
+    "content": "Here's my framework for Code quality and testing...\n\nI've been thinking about this topic lately.\n\nHere are my key insights:\n\n1. Start with understanding the fundamentals\n2. Practice consistently and deliberately\n3. Learn from both successes and failures\n4. Share your knowledge with others\n\nThe journey of mastery is ongoing.\n\nWhat's your experience with this? I'd love to hear your thoughts in the comments.\n\n#Professional #Growth #Learning\n\n#CodequalityandtestingExpert #LinkedIn #Career #ThoughtLeadership #Professional",
+    "metadata": {
+      "content_type": "authority",
+      "topic": "Code quality and testing",
+      "generated_at": "2026-03-05T23:35:24.881822"
+    },
+    "scheduled_for": "2026-03-06T09:00:00",
+    "status": "scheduled",
+    "created_at": "2026-03-05T23:35:24.882142"
+  },
+  {
+    "id": "post_20260305_234738",
+    "content": "# \ud83d\udccc What\u2019s Happening With Anthropic\u2019s Claude AI?\n\nOver the past few days, there has been major discussion around **Anthropic\u2019s Claude AI** and reports of restrictions in U.S. government sectors.\n\nHere\u2019s a simple breakdown:\n\n## \ud83d\udea8 What Happened?\n\n- The U.S. Department of Defense reportedly designated Anthropic as a \u201csupply-chain risk.\u201d\n- Some federal agencies began phasing out the use of Claude in government operations.\n- The issue appears to stem from disagreements over how AI systems like Claude can be used in defense and surveillance contexts.\n\n## \ud83e\udd16 Is Claude Banned Completely?\n\nNo.\n\nClaude is **still running** and remains operational for:\n\n- Businesses\n- Developers\n- Commercial API users\n- General public access\n\nThe restrictions mainly affect certain government and defense-related usage.\n\n## \ud83e\udde0 Why This Matters\n\nThis situation highlights something bigger:\n\nAI is no longer just a tech product \u2014  \nit\u2019s becoming a **geopolitical and regulatory issue**.\n\nGovernments, companies, and AI labs are now navigating:\n\n- Ethics\n- National security\n- AI governance\n- Responsible deployment\n\nThe future of AI won\u2019t just be about capability.\nIt will be about **control, trust, and alignment.**\n\n---\n\nThe AI industry is evolving fast \u2014 and events like this show how deeply AI is now integrated into global systems.\n\n#AI #Anthropic #ClaudeAI #ArtificialIntelligence #TechNews #Innovation #AIGovernance",
+    "metadata": {
+      "source": "manual",
+      "filename": "frsit_post.md"
+    },
+    "scheduled_for": "2026-03-05T23:52:38.269112",
+    "status": "scheduled",
+    "created_at": "2026-03-05T23:47:38.269985"
+  },
+  {
+    "id": "post_20260305_234739",
+    "content": "This is a template for manual LinkedIn posts.\n\nReplace this text with your actual post content.\n\nTips for great LinkedIn posts:\n- Start with a strong hook\n- Keep paragraphs short\n- Add value for your audience\n- End with a call-to-action\n- Use 3-5 relevant hashtags\n\nWhen you're ready, save this file and the automation will schedule it!",
+    "metadata": {
+      "source": "manual",
+      "priority": "high",
+      "content_type": "custom"
+    },
+    "scheduled_for": "2026-03-05T23:52:39.351133",
+    "status": "scheduled",
+    "created_at": "2026-03-05T23:47:39.351744"
+  },
+  {
+    "id": "post_20260307_233202",
+    "content": "Most people don't know this about AI Automation...\n\nJust wrapped up an interesting project.\n\nKey takeaways:\n\u2022 Planning is crucial but flexibility is key\n\u2022 Communication makes or breaks a team\n\u2022 Small improvements compound over time\n\u2022 Always focus on delivering value\n\nGrateful for the learning opportunity.\n\nWhat's the biggest lesson you've learned recently?\n\n#Career #Development #Teamwork\n\n#Growth #AIAutomation #AIAutomationTips #Motivation #Professional",
+    "metadata": {
+      "content_type": "thought_leadership",
+      "topic": "AI Automation",
+      "generated_at": "2026-03-07T23:32:02.051937"
+    },
+    "scheduled_for": "2026-03-08T09:00:00",
+    "status": "scheduled",
+    "created_at": "2026-03-07T23:32:02.053114"
+  }
+]

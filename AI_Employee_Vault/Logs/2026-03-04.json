@@ -1,0 +1,914 @@
+[
+  {
+    "timestamp": "2026-03-04T00:12:16.922948",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Suhail Khan <sc3078745@gmail.com>",
+    "parameters": {
+      "subject": "testing email replying",
+      "gmail_id": "19cb4e4bcee687c9",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb4e4bcee687c9.md"
+  },
+  {
+    "timestamp": "2026-03-04T00:12:17.364019",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Futurepedia <mail@newsletter.futurepedia.io>",
+    "parameters": {
+      "subject": "The Practical Way to Start Using AI Agents",
+      "gmail_id": "19cb489f18bc34e7",
+      "priority": "high"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb489f18bc34e7.md"
+  },
+  {
+    "timestamp": "2026-03-04T00:12:17.764899",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Indeed <alert@indeed.com>",
+    "parameters": {
+      "subject": "Senior Product & Brand Designer at Nao Medical and 4 more front end developer jobs in Karachi for you!",
+      "gmail_id": "19cb40bfd44bce27",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb40bfd44bce27.md"
+  },
+  {
+    "timestamp": "2026-03-04T00:12:18.158381",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Discord <noreply@discord.com>",
+    "parameters": {
+      "subject": "asharibali mentioned you in GIAIC",
+      "gmail_id": "19cb267ee5b0e2f8",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb267ee5b0e2f8.md"
+  },
+  {
+    "timestamp": "2026-03-04T00:12:18.759823",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Zoom <teamzoom@e.zoom.us>",
+    "parameters": {
+      "subject": "Upgrade your team to Zoom Workplace Pro annual",
+      "gmail_id": "19cb17386d141542",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb17386d141542.md"
+  },
+  {
+    "timestamp": "2026-03-04T00:12:19.353044",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Job alerts from Google <notify-noreply@google.com>",
+    "parameters": {
+      "subject": "3 new jobs for \u2018full stack developer jobs in karachi \u2019 - 2 Mar",
+      "gmail_id": "19cb04052594f9de",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb04052594f9de.md"
+  },
+  {
+    "timestamp": "2026-03-04T00:12:19.783287",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Indeed <alert@indeed.com>",
+    "parameters": {
+      "subject": "React JS Developer at Hul Hub Pvt Ltd and 6 more front end developer jobs in Karachi for you!",
+      "gmail_id": "19caf5838c94a601",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19caf5838c94a601.md"
+  },
+  {
+    "timestamp": "2026-03-04T00:12:20.153366",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Adobe Podcast <team@podcast.adobe.com>",
+    "parameters": {
+      "subject": "Easily convert your audio to video",
+      "gmail_id": "19cae33ce5fff3bf",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cae33ce5fff3bf.md"
+  },
+  {
+    "timestamp": "2026-03-04T00:12:20.506380",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Discord <noreply@discord.com>",
+    "parameters": {
+      "subject": "asharibali mentioned you in GIAIC",
+      "gmail_id": "19cac076b7aeabed",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cac076b7aeabed.md"
+  },
+  {
+    "timestamp": "2026-03-04T00:12:20.881912",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Job alerts from Google <notify-noreply@google.com>",
+    "parameters": {
+      "subject": "2 new jobs for \u2018full stack developer jobs in karachi \u2019 - 1 Mar",
+      "gmail_id": "19cab19f4727aaeb",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cab19f4727aaeb.md"
+  },
+  {
+    "timestamp": "2026-03-04T00:18:04.298779",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Futurepedia <vivek@newsletter.futurepedia.io>",
+    "parameters": {
+      "subject": "You\u2019re not the type to fall behind",
+      "gmail_id": "19cb522648e4ec34",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb522648e4ec34.md"
+  },
+  {
+    "timestamp": "2026-03-04T00:23:01.151036",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cb40bfd44bce27.md",
+      "EMAIL_19cb489f18bc34e7.md",
+      "EMAIL_19cb522648e4ec34.md"
+    ],
+    "parameters": {
+      "files_count": 3,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T00:25:42.957416",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cb40bfd44bce27.md",
+      "EMAIL_19cb489f18bc34e7.md",
+      "EMAIL_19cb522648e4ec34.md"
+    ],
+    "parameters": {
+      "files_count": 3,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T01:11:51.180260",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Suhail Khan <sc3078745@gmail.com>",
+    "parameters": {
+      "subject": "testing email automation",
+      "gmail_id": "19cb54b00b38a747",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb54b00b38a747.md"
+  },
+  {
+    "timestamp": "2026-03-04T01:11:51.972642",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Futurepedia <mail@newsletter.futurepedia.io>",
+    "parameters": {
+      "subject": "The Practical Way to Start Using AI Agents",
+      "gmail_id": "19cb489f18bc34e7",
+      "priority": "high"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb489f18bc34e7.md"
+  },
+  {
+    "timestamp": "2026-03-04T01:11:52.572350",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Indeed <alert@indeed.com>",
+    "parameters": {
+      "subject": "Senior Product & Brand Designer at Nao Medical and 4 more front end developer jobs in Karachi for you!",
+      "gmail_id": "19cb40bfd44bce27",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb40bfd44bce27.md"
+  },
+  {
+    "timestamp": "2026-03-04T01:11:53.089705",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Discord <noreply@discord.com>",
+    "parameters": {
+      "subject": "asharibali mentioned you in GIAIC",
+      "gmail_id": "19cb267ee5b0e2f8",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb267ee5b0e2f8.md"
+  },
+  {
+    "timestamp": "2026-03-04T01:11:53.496165",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Zoom <teamzoom@e.zoom.us>",
+    "parameters": {
+      "subject": "Upgrade your team to Zoom Workplace Pro annual",
+      "gmail_id": "19cb17386d141542",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb17386d141542.md"
+  },
+  {
+    "timestamp": "2026-03-04T01:11:53.834996",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Job alerts from Google <notify-noreply@google.com>",
+    "parameters": {
+      "subject": "3 new jobs for \u2018full stack developer jobs in karachi \u2019 - 2 Mar",
+      "gmail_id": "19cb04052594f9de",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb04052594f9de.md"
+  },
+  {
+    "timestamp": "2026-03-04T01:11:54.389337",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Indeed <alert@indeed.com>",
+    "parameters": {
+      "subject": "React JS Developer at Hul Hub Pvt Ltd and 6 more front end developer jobs in Karachi for you!",
+      "gmail_id": "19caf5838c94a601",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19caf5838c94a601.md"
+  },
+  {
+    "timestamp": "2026-03-04T01:11:54.919871",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Adobe Podcast <team@podcast.adobe.com>",
+    "parameters": {
+      "subject": "Easily convert your audio to video",
+      "gmail_id": "19cae33ce5fff3bf",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cae33ce5fff3bf.md"
+  },
+  {
+    "timestamp": "2026-03-04T01:11:55.392003",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Discord <noreply@discord.com>",
+    "parameters": {
+      "subject": "asharibali mentioned you in GIAIC",
+      "gmail_id": "19cac076b7aeabed",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cac076b7aeabed.md"
+  },
+  {
+    "timestamp": "2026-03-04T01:11:55.829997",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Job alerts from Google <notify-noreply@google.com>",
+    "parameters": {
+      "subject": "2 new jobs for \u2018full stack developer jobs in karachi \u2019 - 1 Mar",
+      "gmail_id": "19cab19f4727aaeb",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cab19f4727aaeb.md"
+  },
+  {
+    "timestamp": "2026-03-04T01:14:54.157491",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cb54b00b38a747.md"
+    ],
+    "parameters": {
+      "files_count": 1,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T01:29:18.762672",
+    "action_type": "email_sent",
+    "actor": "approval_processor",
+    "target": "email_send",
+    "parameters": {
+      "file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Approved\\APPROVAL_email_test_automation.md",
+      "type": "approval_request",
+      "amount": null,
+      "recipient": ""
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:07:13.365667",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "My gaming Chanal <mygamingchanal786@gmail.com>",
+    "parameters": {
+      "subject": "Important notice from GIAIC",
+      "gmail_id": "19cb9ceeeca0c0f5",
+      "priority": "high"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb9ceeeca0c0f5.md"
+  },
+  {
+    "timestamp": "2026-03-04T22:07:13.779055",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Claude Team <no-reply@email.claude.com>",
+    "parameters": {
+      "subject": "Reminder: Claude Code Windows Path Migration \u2013 Action Required by March 12",
+      "gmail_id": "19cb9608898c0c61",
+      "priority": "high"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb9608898c0c61.md"
+  },
+  {
+    "timestamp": "2026-03-04T22:07:14.222123",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Indeed <alert@indeed.com>",
+    "parameters": {
+      "subject": "Wordpress Developer (Onsite) Gulistan e johar karachi at Gorzilla Tech and 3 more front end developer jobs in Karachi for you!",
+      "gmail_id": "19cb911911f1de6f",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb911911f1de6f.md"
+  },
+  {
+    "timestamp": "2026-03-04T22:07:14.607925",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "\"Adrian | JS Mastery\" <contact@jsmastery.pro>",
+    "parameters": {
+      "subject": "If you can build APIs\u2026 you can build AI systems",
+      "gmail_id": "19cb7a1ca5fbec11",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb7a1ca5fbec11.md"
+  },
+  {
+    "timestamp": "2026-03-04T22:07:15.061407",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Discord <noreply@discord.com>",
+    "parameters": {
+      "subject": "asharibali mentioned you in GIAIC",
+      "gmail_id": "19cb776f6b078895",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb776f6b078895.md"
+  },
+  {
+    "timestamp": "2026-03-04T22:07:15.518386",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Job alerts from Google <notify-noreply@google.com>",
+    "parameters": {
+      "subject": "2 new jobs for \u2018full stack developer jobs in karachi \u2019 - 3 Mar",
+      "gmail_id": "19cb59064e391ca6",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb59064e391ca6.md"
+  },
+  {
+    "timestamp": "2026-03-04T22:16:11.251170",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cb59064e391ca6.md",
+      "EMAIL_19cb776f6b078895.md",
+      "EMAIL_19cb7a1ca5fbec11.md",
+      "EMAIL_19cb911911f1de6f.md",
+      "EMAIL_19cb9608898c0c61.md",
+      "EMAIL_19cb9ceeeca0c0f5.md"
+    ],
+    "parameters": {
+      "files_count": 6,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:16:51.787934",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cb59064e391ca6.md",
+      "EMAIL_19cb776f6b078895.md",
+      "EMAIL_19cb7a1ca5fbec11.md",
+      "EMAIL_19cb911911f1de6f.md",
+      "EMAIL_19cb9608898c0c61.md",
+      "EMAIL_19cb9ceeeca0c0f5.md"
+    ],
+    "parameters": {
+      "files_count": 6,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:21:10.570098",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cab19f4727aaeb.md",
+      "EMAIL_19cac076b7aeabed.md",
+      "EMAIL_19cae33ce5fff3bf.md",
+      "EMAIL_19caf5838c94a601.md",
+      "EMAIL_19cb04052594f9de.md",
+      "EMAIL_19cb17386d141542.md",
+      "EMAIL_19cb267ee5b0e2f8.md",
+      "EMAIL_19cb40bfd44bce27.md",
+      "EMAIL_19cb489f18bc34e7.md",
+      "EMAIL_19cb9ceeeca0c0f5.md"
+    ],
+    "parameters": {
+      "files_count": 10,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:35:54.497584",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Test Automation - Reply Needed_20260304_223554.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:35:54.581470",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Test Email Sending_20260304_223554.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:35:54.657060",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_testing replying email_20260304_223554.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:35:54.719512",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Important notice from GIAIC_20260304_223554.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:36:54.446298",
+    "action_type": "email_failed",
+    "actor": "approval_processor",
+    "target": "email_send",
+    "parameters": {
+      "file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Approved\\APPROVAL_email_Important notice from GIAIC_20260304_223554.md",
+      "type": "approval_request",
+      "amount": null,
+      "recipient": ""
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:36:59.416418",
+    "action_type": "email_failed",
+    "actor": "approval_processor",
+    "target": "email_send",
+    "parameters": {
+      "file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Approved\\APPROVAL_email_Important notice from GIAIC_20260304_223554.md",
+      "type": "approval_request",
+      "amount": null,
+      "recipient": ""
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:38:01.512517",
+    "action_type": "email_failed",
+    "actor": "approval_processor",
+    "target": "email_send",
+    "parameters": {
+      "file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Approved\\APPROVAL_email_Important notice from GIAIC_20260304_223554.md",
+      "type": "approval_request",
+      "amount": null,
+      "recipient": ""
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:38:05.610605",
+    "action_type": "email_failed",
+    "actor": "approval_processor",
+    "target": "email_send",
+    "parameters": {
+      "file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Approved\\APPROVAL_email_Important notice from GIAIC_20260304_223554.md",
+      "type": "approval_request",
+      "amount": null,
+      "recipient": ""
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:39:00.661018",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Test Automation - Reply Needed_20260304_223900.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:39:00.725137",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Test Email Sending_20260304_223900.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:39:00.791600",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_testing replying email_20260304_223900.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:39:00.873793",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Important notice from GIAIC_20260304_223900.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:41:42.491754",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Test Automation - Reply Needed_20260304_224142.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:41:42.543541",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Test Email Sending_20260304_224142.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:41:42.624405",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_testing replying email_20260304_224142.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:41:42.705745",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Important notice from GIAIC_20260304_224142.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T22:42:04.749525",
+    "action_type": "email_sent",
+    "actor": "approval_processor",
+    "target": "email_send",
+    "parameters": {
+      "file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Approved\\APPROVAL_email_Important notice from GIAIC_20260304_224142.md",
+      "type": "approval_request",
+      "amount": null,
+      "recipient": ""
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T23:09:17.868386",
+    "action_type": "rejected",
+    "actor": "approval_processor",
+    "target": "email_send",
+    "parameters": {
+      "file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Rejected\\APPROVAL_email_Test Automation - Reply Needed_20260304_224142.md",
+      "type": "approval_request",
+      "amount": null,
+      "recipient": ""
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T23:09:17.937592",
+    "action_type": "rejected",
+    "actor": "approval_processor",
+    "target": "email_send",
+    "parameters": {
+      "file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Rejected\\APPROVAL_email_Test Email Sending_20260304_224142.md",
+      "type": "approval_request",
+      "amount": null,
+      "recipient": ""
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T23:09:18.043700",
+    "action_type": "rejected",
+    "actor": "approval_processor",
+    "target": "email_send",
+    "parameters": {
+      "file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Rejected\\APPROVAL_email_testing replying email_20260304_224142.md",
+      "type": "approval_request",
+      "amount": null,
+      "recipient": ""
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T23:26:51.892852",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "My gaming Chanal <mygamingchanal786@gmail.com>",
+    "parameters": {
+      "subject": "Please send me over class timing",
+      "gmail_id": "19cba08905511d5d",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cba08905511d5d.md"
+  },
+  {
+    "timestamp": "2026-03-04T23:26:52.277477",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Claude Team <no-reply@email.claude.com>",
+    "parameters": {
+      "subject": "Reminder: Claude Code Windows Path Migration \u2013 Action Required by March 12",
+      "gmail_id": "19cb9608898c0c61",
+      "priority": "high"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb9608898c0c61.md"
+  },
+  {
+    "timestamp": "2026-03-04T23:26:52.651480",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Indeed <alert@indeed.com>",
+    "parameters": {
+      "subject": "Wordpress Developer (Onsite) Gulistan e johar karachi at Gorzilla Tech and 3 more front end developer jobs in Karachi for you!",
+      "gmail_id": "19cb911911f1de6f",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb911911f1de6f.md"
+  },
+  {
+    "timestamp": "2026-03-04T23:26:53.011614",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "\"Adrian | JS Mastery\" <contact@jsmastery.pro>",
+    "parameters": {
+      "subject": "If you can build APIs\u2026 you can build AI systems",
+      "gmail_id": "19cb7a1ca5fbec11",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb7a1ca5fbec11.md"
+  },
+  {
+    "timestamp": "2026-03-04T23:26:53.364369",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Discord <noreply@discord.com>",
+    "parameters": {
+      "subject": "asharibali mentioned you in GIAIC",
+      "gmail_id": "19cb776f6b078895",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb776f6b078895.md"
+  },
+  {
+    "timestamp": "2026-03-04T23:26:53.784335",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Job alerts from Google <notify-noreply@google.com>",
+    "parameters": {
+      "subject": "2 new jobs for \u2018full stack developer jobs in karachi \u2019 - 3 Mar",
+      "gmail_id": "19cb59064e391ca6",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb59064e391ca6.md"
+  },
+  {
+    "timestamp": "2026-03-04T23:26:54.163136",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Futurepedia <mail@newsletter.futurepedia.io>",
+    "parameters": {
+      "subject": "The Practical Way to Start Using AI Agents",
+      "gmail_id": "19cb489f18bc34e7",
+      "priority": "high"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb489f18bc34e7.md"
+  },
+  {
+    "timestamp": "2026-03-04T23:26:54.549600",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Indeed <alert@indeed.com>",
+    "parameters": {
+      "subject": "Senior Product & Brand Designer at Nao Medical and 4 more front end developer jobs in Karachi for you!",
+      "gmail_id": "19cb40bfd44bce27",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb40bfd44bce27.md"
+  },
+  {
+    "timestamp": "2026-03-04T23:26:54.941329",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Discord <noreply@discord.com>",
+    "parameters": {
+      "subject": "asharibali mentioned you in GIAIC",
+      "gmail_id": "19cb267ee5b0e2f8",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb267ee5b0e2f8.md"
+  },
+  {
+    "timestamp": "2026-03-04T23:26:55.321257",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Zoom <teamzoom@e.zoom.us>",
+    "parameters": {
+      "subject": "Upgrade your team to Zoom Workplace Pro annual",
+      "gmail_id": "19cb17386d141542",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cb17386d141542.md"
+  },
+  {
+    "timestamp": "2026-03-04T23:28:20.054295",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cb59064e391ca6.md",
+      "EMAIL_19cb776f6b078895.md",
+      "EMAIL_19cb7a1ca5fbec11.md",
+      "EMAIL_19cb911911f1de6f.md",
+      "EMAIL_19cb9608898c0c61.md",
+      "EMAIL_19cba08905511d5d.md"
+    ],
+    "parameters": {
+      "files_count": 6,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T23:28:59.313407",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cb59064e391ca6.md",
+      "EMAIL_19cb776f6b078895.md",
+      "EMAIL_19cb7a1ca5fbec11.md",
+      "EMAIL_19cb911911f1de6f.md",
+      "EMAIL_19cb9608898c0c61.md",
+      "EMAIL_19cba08905511d5d.md"
+    ],
+    "parameters": {
+      "files_count": 6,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T23:55:11.990813",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cb17386d141542.md",
+      "EMAIL_19cb267ee5b0e2f8.md",
+      "EMAIL_19cb40bfd44bce27.md",
+      "EMAIL_19cb489f18bc34e7.md",
+      "EMAIL_19cba08905511d5d.md"
+    ],
+    "parameters": {
+      "files_count": 5,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T23:55:12.708191",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Please send me over class timi_20260304_235512.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-04T23:55:19.220012",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cb17386d141542.md",
+      "EMAIL_19cb267ee5b0e2f8.md",
+      "EMAIL_19cb40bfd44bce27.md",
+      "EMAIL_19cb489f18bc34e7.md",
+      "EMAIL_19cba08905511d5d.md"
+    ],
+    "parameters": {
+      "files_count": 5,
+      "dry_run": false
+    },
+    "result": "success"
+  }
+]

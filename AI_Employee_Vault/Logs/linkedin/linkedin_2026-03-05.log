@@ -1,0 +1,23 @@
+2026-03-05 23:34:29,331 - LinkedInAutomation - INFO - LinkedIn Automation initialized
+2026-03-05 23:34:37,186 - LinkedInAutomation - INFO - LinkedIn Automation initialized
+2026-03-05 23:34:37,187 - LinkedInAutomation - INFO - Generating new LinkedIn post...
+2026-03-05 23:34:37,380 - LinkedInAutomation - INFO - Generated post: 168 chars, type: product
+2026-03-05 23:34:37,382 - LinkedInAutomation - INFO - Post scheduled with ID: post_20260305_233437
+2026-03-05 23:35:24,656 - LinkedInAutomation - INFO - LinkedIn Automation initialized
+2026-03-05 23:35:24,656 - LinkedInAutomation - INFO - Generating new LinkedIn post...
+2026-03-05 23:35:24,881 - LinkedInAutomation - INFO - Generated post: 522 chars, type: authority
+2026-03-05 23:35:24,901 - LinkedInAutomation - INFO - Post scheduled with ID: post_20260305_233524
+2026-03-05 23:47:29,701 - LinkedInAutomation - INFO - Test log entry
+2026-03-05 23:47:38,269 - LinkedInAutomation - INFO - Scheduling manual post with priority: frsit_post.md
+2026-03-05 23:47:38,342 - LinkedInAutomation - INFO - Manual post scheduled with ID: post_20260305_234738
+2026-03-05 23:47:38,348 - LinkedInAutomation - INFO - Moved to pending: post_20260305_234738_frsit_post.md
+2026-03-05 23:47:39,351 - LinkedInAutomation - INFO - Scheduling manual post with priority: TEMPLATE.json
+2026-03-05 23:47:39,426 - LinkedInAutomation - INFO - Manual post scheduled with ID: post_20260305_234739
+2026-03-05 23:47:39,430 - LinkedInAutomation - INFO - Moved to pending: post_20260305_234739_TEMPLATE.json
+2026-03-05 23:47:45,538 - LinkedInAutomation - INFO - LinkedIn Automation initialized
+2026-03-05 23:47:52,954 - LinkedInAutomation - INFO - LinkedIn Automation initialized
+2026-03-05 23:47:52,955 - LinkedInAutomation - INFO - Starting continuous LinkedIn automation (check every 15 min)
+2026-03-05 23:47:52,956 - LinkedInAutomation - INFO - Starting LinkedIn automation cycle...
+2026-03-05 23:47:52,961 - LinkedInAutomation - INFO - Watching for manual posts in: C:\Users\Pcw\OneDrive\Desktop\hacatoon-0\Personal_AI_Employee_FTEs\AI_Employee_Vault\linkedin\manual_posts
+2026-03-05 23:47:52,962 - LinkedInAutomation - INFO - Next post scheduled for: 2026-03-06 09:00:00
+2026-03-05 23:47:52,963 - LinkedInAutomation - INFO - Schedule summary: 4 scheduled, 0 posted

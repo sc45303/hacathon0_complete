@@ -1,0 +1,182 @@
+2026-03-03 18:17:04,512 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-03 18:17:04,532 - ApprovalRequestCreator - INFO - Created approval request: APPROVAL_file_processing_20260303_181704.md
+2026-03-03 18:17:04,563 - ApprovalRequestCreator - INFO - Created approval request: APPROVAL_file_processing_20260303_181704.md
+2026-03-03 18:17:04,590 - ApprovalRequestCreator - INFO - Created approval request: APPROVAL_file_processing_20260303_181704.md
+2026-03-03 18:17:04,611 - ApprovalRequestCreator - INFO - Created 3 approval requests
+2026-03-03 22:07:11,128 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-03 22:07:11,138 - ApprovalRequestCreator - INFO - Skipping approval for file_processing task: PLAN_20260301_235610_FILE_test.md.md
+2026-03-03 22:07:11,142 - ApprovalRequestCreator - INFO - Skipping approval for file_processing task: PLAN_20260302_035145_FILE_test_correct_inbox.md.md
+2026-03-03 22:07:11,145 - ApprovalRequestCreator - INFO - Skipping approval for file_processing task: PLAN_20260302_035145_FILE_test_final.md.md
+2026-03-03 22:42:57,010 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-03 22:47:51,985 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-03 22:48:30,785 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-03 23:13:25,495 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-04 00:23:03,140 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-04 00:25:43,397 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-04 01:14:54,723 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-04 22:16:12,177 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-04 22:16:54,874 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-04 22:21:11,186 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-04 22:35:54,458 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-04 22:35:54,494 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Test Automation - Reply Needed_20260304_223554.md
+2026-03-04 22:35:54,516 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Test Email Sending_20260304_223554.md
+2026-03-04 22:35:54,606 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_testing replying email_20260304_223554.md
+2026-03-04 22:35:54,679 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Important notice from GIAIC_20260304_223554.md
+2026-03-04 22:35:54,725 - ApprovalRequestCreator - INFO - Created 4 approval requests (0 from plans, 4 from emails)
+2026-03-04 22:39:00,569 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-04 22:39:00,607 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Test Automation - Reply Needed_20260304_223900.md
+2026-03-04 22:39:00,678 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Test Email Sending_20260304_223900.md
+2026-03-04 22:39:00,739 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_testing replying email_20260304_223900.md
+2026-03-04 22:39:00,821 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Important notice from GIAIC_20260304_223900.md
+2026-03-04 22:39:00,883 - ApprovalRequestCreator - INFO - Created 4 approval requests (0 from plans, 4 from emails)
+2026-03-04 22:41:42,458 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-04 22:41:42,469 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Test Automation - Reply Needed_20260304_224142.md
+2026-03-04 22:41:42,498 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Test Email Sending_20260304_224142.md
+2026-03-04 22:41:42,560 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_testing replying email_20260304_224142.md
+2026-03-04 22:41:42,648 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Important notice from GIAIC_20260304_224142.md
+2026-03-04 22:41:42,714 - ApprovalRequestCreator - INFO - Created 4 approval requests (0 from plans, 4 from emails)
+2026-03-04 23:28:20,268 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-04 23:28:59,875 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-04 23:55:12,495 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-04 23:55:12,687 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Please send me over class timi_20260304_235512.md
+2026-03-04 23:55:12,713 - ApprovalRequestCreator - INFO - Created 1 approval requests (0 from plans, 1 from emails)
+2026-03-04 23:55:19,354 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-05 00:20:26,013 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-05 00:20:26,025 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Test Automation - Reply Needed_20260305_002026.md
+2026-03-05 00:20:26,039 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Test Email Sending_20260305_002026.md
+2026-03-05 00:20:26,052 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_testing replying email_20260305_002026.md
+2026-03-05 00:20:26,070 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Important notice from GIAIC_20260305_002026.md
+2026-03-05 00:20:26,083 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Please send me over class timi_20260305_002026.md
+2026-03-05 00:20:26,093 - ApprovalRequestCreator - INFO - Created 5 approval requests (0 from plans, 5 from emails)
+2026-03-05 00:20:33,942 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-05 00:24:30,816 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-05 00:24:30,837 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Test Automation - Reply Needed_20260305_002430.md
+2026-03-05 00:24:30,878 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Test Email Sending_20260305_002430.md
+2026-03-05 00:24:30,902 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_testing replying email_20260305_002430.md
+2026-03-05 00:24:30,926 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Important notice from GIAIC_20260305_002430.md
+2026-03-05 00:24:30,947 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Please send me over class timi_20260305_002430.md
+2026-03-05 00:24:30,975 - ApprovalRequestCreator - INFO - Created 5 approval requests (0 from plans, 5 from emails)
+2026-03-05 00:25:12,927 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-05 00:25:12,939 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Test Automation - Reply Needed_20260305_002512.md
+2026-03-05 00:25:12,971 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Test Email Sending_20260305_002512.md
+2026-03-05 00:25:12,999 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_testing replying email_20260305_002512.md
+2026-03-05 00:25:13,029 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Important notice from GIAIC_20260305_002513.md
+2026-03-05 00:25:13,056 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Please send me over class timi_20260305_002513.md
+2026-03-05 00:25:13,082 - ApprovalRequestCreator - INFO - Created 5 approval requests (0 from plans, 5 from emails)
+2026-03-05 00:26:39,030 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-05 00:26:39,050 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Test Automation - Reply Needed_20260305_002639.md
+2026-03-05 00:26:39,083 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Test Email Sending_20260305_002639.md
+2026-03-05 00:26:39,111 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_testing replying email_20260305_002639.md
+2026-03-05 00:26:39,151 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Important notice from GIAIC_20260305_002639.md
+2026-03-05 00:26:39,195 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Please send me over class timi_20260305_002639.md
+2026-03-05 00:26:39,243 - ApprovalRequestCreator - INFO - Created 5 approval requests (0 from plans, 5 from emails)
+2026-03-05 00:28:19,454 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-05 00:28:19,463 - ApprovalRequestCreator - INFO - Final reply_draft: NO
+2026-03-05 00:28:19,464 - ApprovalRequestCreator - INFO - Final user_notes: **ACTION REQUIRED: Send email reply**
+Please send ...
+2026-03-05 00:28:19,465 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Test Automation - Reply Needed_20260305_002819.md
+2026-03-05 00:28:19,500 - ApprovalRequestCreator - INFO - Final reply_draft: NO
+2026-03-05 00:28:19,501 - ApprovalRequestCreator - INFO - Final user_notes: **ACTION REQUIRED: Send email reply**
+
+Please send...
+2026-03-05 00:28:19,503 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Test Email Sending_20260305_002819.md
+2026-03-05 00:28:19,537 - ApprovalRequestCreator - INFO - Final reply_draft: NO
+2026-03-05 00:28:19,538 - ApprovalRequestCreator - INFO - Final user_notes: -**ACTION REQUIRED: Send email reply**
+Please send...
+2026-03-05 00:28:19,540 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_testing replying email_20260305_002819.md
+2026-03-05 00:28:19,579 - ApprovalRequestCreator - INFO - Final reply_draft: YES
+2026-03-05 00:28:19,579 - ApprovalRequestCreator - INFO - Final user_notes: **ACTION REQUIRED: Create a calendar event and sen...
+2026-03-05 00:28:19,581 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Important notice from GIAIC_20260305_002819.md
+2026-03-05 00:28:19,613 - ApprovalRequestCreator - INFO - Final reply_draft: NO
+2026-03-05 00:28:19,613 - ApprovalRequestCreator - INFO - Final user_notes: **ACTION REQUIRED: Send email reply**
+
+Please send...
+2026-03-05 00:28:19,615 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Please send me over class timi_20260305_002819.md
+2026-03-05 00:28:19,642 - ApprovalRequestCreator - INFO - Created 5 approval requests (0 from plans, 5 from emails)
+2026-03-05 00:29:11,430 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-05 00:29:11,441 - ApprovalRequestCreator - INFO - Extracted reply draft from user notes: Dear Sender,
+
+Thank you for your email. I confirm ...
+2026-03-05 00:29:11,441 - ApprovalRequestCreator - INFO - Final reply_draft: YES
+2026-03-05 00:29:11,442 - ApprovalRequestCreator - INFO - Final user_notes length: 273
+2026-03-05 00:29:11,443 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Test Automation - Reply Needed_20260305_002911.md
+2026-03-05 00:29:11,486 - ApprovalRequestCreator - INFO - Extracted reply draft from user notes: Dear Sender,
+Thank you for your email. I confirm r...
+2026-03-05 00:29:11,487 - ApprovalRequestCreator - INFO - Final reply_draft: YES
+2026-03-05 00:29:11,487 - ApprovalRequestCreator - INFO - Final user_notes length: 220
+2026-03-05 00:29:11,488 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Test Email Sending_20260305_002911.md
+2026-03-05 00:29:11,514 - ApprovalRequestCreator - INFO - Extracted reply draft from user notes: Dear Sender,
+Thank you for your email. I confirm r...
+2026-03-05 00:29:11,514 - ApprovalRequestCreator - INFO - Final reply_draft: YES
+2026-03-05 00:29:11,514 - ApprovalRequestCreator - INFO - Final user_notes length: 236
+2026-03-05 00:29:11,516 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_testing replying email_20260305_002911.md
+2026-03-05 00:29:11,545 - ApprovalRequestCreator - INFO - Final reply_draft: YES
+2026-03-05 00:29:11,545 - ApprovalRequestCreator - INFO - Final user_notes length: 506
+2026-03-05 00:29:11,547 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Important notice from GIAIC_20260305_002911.md
+2026-03-05 00:29:11,572 - ApprovalRequestCreator - INFO - Extracted reply draft from user notes: 
+Hi Shaher,
+
+Thank you for your email. Here are th...
+2026-03-05 00:29:11,572 - ApprovalRequestCreator - INFO - Final reply_draft: YES
+2026-03-05 00:29:11,572 - ApprovalRequestCreator - INFO - Final user_notes length: 371
+2026-03-05 00:29:11,574 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Please send me over class timi_20260305_002911.md
+2026-03-05 00:29:11,657 - ApprovalRequestCreator - INFO - Created 5 approval requests (0 from plans, 5 from emails)
+2026-03-05 21:14:34,328 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-05 22:13:36,486 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-05 22:13:37,187 - ApprovalRequestCreator - WARNING - Could not find --- markers in user_notes: **ACTION REQUIRED: Send email reply**
+send an email and say in email i will also come
+
+---
+
+_Created
+2026-03-05 22:13:37,188 - ApprovalRequestCreator - INFO - Final reply_draft: NO
+2026-03-05 22:13:37,188 - ApprovalRequestCreator - INFO - Final user_notes length: 144
+2026-03-05 22:13:37,196 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_hi suhail_20260305_221337.md
+2026-03-05 22:13:37,330 - ApprovalRequestCreator - INFO - Created 1 approval requests (0 from plans, 1 from emails)
+2026-03-05 22:13:47,756 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-05 22:41:22,429 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-05 22:56:07,232 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-05 22:56:07,425 - ApprovalRequestCreator - INFO - Extracted reply draft from user notes: send a reply and say the gmail replying is working...
+2026-03-05 22:56:07,425 - ApprovalRequestCreator - INFO - Final reply_draft: YES
+2026-03-05 22:56:07,426 - ApprovalRequestCreator - INFO - Final user_notes length: 155
+2026-03-05 22:56:07,429 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Gmail reply testing_20260305_225607.md
+2026-03-05 22:56:07,521 - ApprovalRequestCreator - INFO - Created 1 approval requests (0 from plans, 1 from emails)
+2026-03-05 22:56:07,522 - ApprovalRequestCreator - INFO - Sleeping for 2 minutes
+2026-03-05 23:06:09,797 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-05 23:06:36,107 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-05 23:16:14,821 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-05 23:19:00,831 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-06 14:14:07,205 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-07 12:28:28,851 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-09 21:18:28,408 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-09 21:23:31,151 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-09 21:23:31,307 - ApprovalRequestCreator - INFO - Extracted reply draft from user notes: [AI Auto-Detected: This email appears to need a re...
+2026-03-09 21:23:31,308 - ApprovalRequestCreator - INFO - Final reply_draft: YES
+2026-03-09 21:23:31,308 - ApprovalRequestCreator - INFO - Final user_notes length: 447
+2026-03-09 21:23:31,310 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_1 new junior front end develop_20260309_212331.md
+2026-03-09 21:23:31,359 - ApprovalRequestCreator - INFO - Extracted reply draft from user notes: [AI Auto-Detected: This email appears to need a re...
+2026-03-09 21:23:31,359 - ApprovalRequestCreator - INFO - Final reply_draft: YES
+2026-03-09 21:23:31,360 - ApprovalRequestCreator - INFO - Final user_notes length: 447
+2026-03-09 21:23:31,361 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_asharibali mentioned you in GI_20260309_212331.md
+2026-03-09 21:23:31,436 - ApprovalRequestCreator - INFO - Extracted reply draft from user notes: [AI Auto-Detected: This email appears to need a re...
+2026-03-09 21:23:31,437 - ApprovalRequestCreator - INFO - Final reply_draft: YES
+2026-03-09 21:23:31,437 - ApprovalRequestCreator - INFO - Final user_notes length: 447
+2026-03-09 21:23:31,439 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_MERN Stack Developer at Mursta_20260309_212331.md
+2026-03-09 21:23:31,502 - ApprovalRequestCreator - INFO - Extracted reply draft from user notes: [AI Auto-Detected: This email appears to need a re...
+2026-03-09 21:23:31,502 - ApprovalRequestCreator - INFO - Final reply_draft: YES
+2026-03-09 21:23:31,502 - ApprovalRequestCreator - INFO - Final user_notes length: 447
+2026-03-09 21:23:31,504 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_1 new junior front end develop_20260309_212331.md
+2026-03-09 21:23:31,579 - ApprovalRequestCreator - INFO - Extracted reply draft from user notes: [AI Auto-Detected: This email appears to need a re...
+2026-03-09 21:23:31,579 - ApprovalRequestCreator - INFO - Final reply_draft: YES
+2026-03-09 21:23:31,579 - ApprovalRequestCreator - INFO - Final user_notes length: 447
+2026-03-09 21:23:31,583 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_online you could be eligible f_20260309_212331.md
+2026-03-09 21:23:31,654 - ApprovalRequestCreator - INFO - Extracted reply draft from user notes: [AI Auto-Detected: This email appears to need a re...
+2026-03-09 21:23:31,654 - ApprovalRequestCreator - INFO - Final reply_draft: YES
+2026-03-09 21:23:31,654 - ApprovalRequestCreator - INFO - Final user_notes length: 447
+2026-03-09 21:23:31,656 - ApprovalRequestCreator - INFO - Created approval request from email: APPROVAL_email_Full Stack Developer at All-St_20260309_212331.md
+2026-03-09 21:23:31,695 - ApprovalRequestCreator - INFO - Created 6 approval requests (0 from plans, 6 from emails)
+2026-03-09 22:38:07,182 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-09 22:42:28,774 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-09 22:48:52,463 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-09 22:52:30,966 - ApprovalRequestCreator - INFO - Starting Approval Request Creator
+2026-03-09 22:58:23,605 - ApprovalRequestCreator - INFO - Starting Approval Request Creator

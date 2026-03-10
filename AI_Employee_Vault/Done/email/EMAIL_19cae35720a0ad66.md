@@ -1,0 +1,241 @@
+---
+type: email
+from: ScreenRec <info@screenrec.com>
+to: sc3078745@gmail.com
+subject: Your plan has changed to Free Forever - $0
+received: 2026-03-03T14:31:58.120820
+priority: normal
+status: pending
+gmail_id: 19cae35720a0ad66
+---
+
+## Email Content
+
+Hi suhail  khan,
+			Your trial has ended, and your account has been switched to the Forever Free $0 plan.
+			This includes all our free features:
+
+			
+
+
+	
+	
+		
+		Unlimited Recording limit 
+		
+		Up to 720p recording quality
+		
+		  No watermark
+		
+		  Screen + Cam + Audio recording
+		
+		  Screenshots + Annotations
+		
+		For personal use only
+		
+		2 GB Cloud Storage
+		
+		1 User Seats 
+		
+		Basic self-serve KB support
+		
+	
+
+
+
+
+			Should you upgrade to a paid plan?
+			Our paid plans are perfect if you want to:
+			
+				Get more cloud storage
+				Use 1080p or 4k video recording (high-resolution)
+				Remove the 3-2-1 countdown
+				Invite colleagues to collaborate with the User Seats feature
+			
+			Compare plans
+			Helping 9 million people around the world to stay connected.
+    
+                
+              
+            
+              
+                
+                  
+      
+        
+          
+            
+              
+      
+    
+            
+          
+        
+      
+    
+                
+              
+            
+        
+      
+    
+      
+    
+          
+              
+            
+          
+        
+        
+      
+    
+      
+      
+    
+      
+      
+        
+        
+          
+            
+              
+                
+              
+                
+                  
+      
+        
+          
+            
+              
+                
+                  
+                    
+                  
+                
+              
+            
+          
+        
+        
+      
+    
+                
+              
+            
+              
+                
+                  
+      
+        
+          
+            
+              
+                
+                  
+                    
+                  
+                
+              
+            
+          
+        
+        
+      
+    
+                
+              
+            
+              
+                
+                  
+      
+        
+          
+            
+              
+                
+                  
+                    
+                  
+                
+              
+            
+          
+        
+        
+      
+    
+                
+              
+            
+              
+                
+                  
+      
+        
+          
+            
+              
+                
+                  
+                    
+                  
+                
+              
+            
+          
+        
+        
+      
+    
+                
+              
+            
+              
+            
+          
+        
+        
+      
+    
+      
+      
+    
+    
+      Copyright @ 2026 ScreenRec All Rights Reserved.
+			524 Union St, San Francisco, CA 94133, United States
+    
+      
+      
+    
+      
+      
+        
+        
+          
+            
+              
+                
+            
+      
+        
+      
+        
+          
+              
+                
+                  
+      You are receiving this email because you signed up for ScreenRec.
+			If you wish to change the types of emails you receive or unsubscribe from all future emails, please click here.
+
+
+## Suggested Actions
+
+- [ ] Reply to sender
+- [ ] Forward to relevant party
+- [ ] Archive after processing
+
+## Notes
+
+_Add your notes here_

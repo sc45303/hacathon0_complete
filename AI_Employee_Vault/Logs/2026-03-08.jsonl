@@ -1,0 +1,194 @@
+{"timestamp": "2026-03-08T00:23:59.964874", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_20260307_210927.md"}}
+{"timestamp": "2026-03-08T00:23:59.968050", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002359", "title": "Process: EMAIL_20260307_210927", "steps": 4}}
+{"timestamp": "2026-03-08T00:23:59.969100", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "EMAIL_20260307_210927.md", "plan_id": "PLAN_20260308_002359", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:00.008402", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002359"}}
+{"timestamp": "2026-03-08T00:24:00.009810", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002359", "steps_executed": 2}}
+{"timestamp": "2026-03-08T00:24:00.014149", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_20260307_210927.md"}}
+{"timestamp": "2026-03-08T00:24:00.016499", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_REQ_20260307_225233.md"}}
+{"timestamp": "2026-03-08T00:24:00.019730", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002400", "title": "Process: EMAIL_REQ_20260307_225233", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:00.020855", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "EMAIL_REQ_20260307_225233.md", "plan_id": "PLAN_20260308_002400", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:00.047229", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002400"}}
+{"timestamp": "2026-03-08T00:24:00.048208", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002400", "steps_executed": 2}}
+{"timestamp": "2026-03-08T00:24:00.130591", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_REQ_20260307_225233.md"}}
+{"timestamp": "2026-03-08T00:24:00.132514", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_REQ_20260307_235046.md"}}
+{"timestamp": "2026-03-08T00:24:00.135092", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002400", "title": "Process: EMAIL_REQ_20260307_235046", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:00.136132", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "EMAIL_REQ_20260307_235046.md", "plan_id": "PLAN_20260308_002400", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:00.161408", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002400"}}
+{"timestamp": "2026-03-08T00:24:00.162594", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002400", "steps_executed": 2}}
+{"timestamp": "2026-03-08T00:24:00.177337", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_REQ_20260307_235046.md"}}
+{"timestamp": "2026-03-08T00:24:00.178995", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_REQ_20260308_002341.md"}}
+{"timestamp": "2026-03-08T00:24:00.181683", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002400", "title": "Process: EMAIL_REQ_20260308_002341", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:00.182552", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "EMAIL_REQ_20260308_002341.md", "plan_id": "PLAN_20260308_002400", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:00.212451", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002400"}}
+{"timestamp": "2026-03-08T00:24:00.213684", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002400", "steps_executed": 2}}
+{"timestamp": "2026-03-08T00:24:00.244322", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_REQ_20260308_002341.md"}}
+{"timestamp": "2026-03-08T00:24:00.246573", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_REQ_20260307_225246.md"}}
+{"timestamp": "2026-03-08T00:24:00.249653", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002400", "title": "Process: LINKEDIN_REQ_20260307_225246", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:00.250557", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "LINKEDIN_REQ_20260307_225246.md", "plan_id": "PLAN_20260308_002400", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:00.292119", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002400"}}
+{"timestamp": "2026-03-08T00:24:00.293094", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002400", "steps_executed": 2}}
+{"timestamp": "2026-03-08T00:24:00.324670", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_REQ_20260307_225246.md"}}
+{"timestamp": "2026-03-08T00:24:00.327133", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_REQ_20260307_235159.md"}}
+{"timestamp": "2026-03-08T00:24:00.329804", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002400", "title": "Process: LINKEDIN_REQ_20260307_235159", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:00.330690", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "LINKEDIN_REQ_20260307_235159.md", "plan_id": "PLAN_20260308_002400", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:00.358298", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002400"}}
+{"timestamp": "2026-03-08T00:24:00.359191", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002400", "steps_executed": 2}}
+{"timestamp": "2026-03-08T00:24:00.395150", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_REQ_20260307_235159.md"}}
+{"timestamp": "2026-03-08T00:24:19.657298", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_20260307_210927.md"}}
+{"timestamp": "2026-03-08T00:24:19.660115", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419", "title": "Process: EMAIL_20260307_210927", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:19.661186", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "EMAIL_20260307_210927.md", "plan_id": "PLAN_20260308_002419", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:19.693061", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419"}}
+{"timestamp": "2026-03-08T00:24:19.693946", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419", "steps_executed": 2}}
+{"timestamp": "2026-03-08T00:24:19.697955", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_20260307_210927.md"}}
+{"timestamp": "2026-03-08T00:24:19.700220", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_REQ_20260307_225233.md"}}
+{"timestamp": "2026-03-08T00:24:19.702904", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419", "title": "Process: EMAIL_REQ_20260307_225233", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:19.704057", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "EMAIL_REQ_20260307_225233.md", "plan_id": "PLAN_20260308_002419", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:19.726609", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419"}}
+{"timestamp": "2026-03-08T00:24:19.727558", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419", "steps_executed": 2}}
+{"timestamp": "2026-03-08T00:24:19.753954", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_REQ_20260307_225233.md"}}
+{"timestamp": "2026-03-08T00:24:19.755614", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_REQ_20260307_235046.md"}}
+{"timestamp": "2026-03-08T00:24:19.758273", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419", "title": "Process: EMAIL_REQ_20260307_235046", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:19.759131", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "EMAIL_REQ_20260307_235046.md", "plan_id": "PLAN_20260308_002419", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:19.782723", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419"}}
+{"timestamp": "2026-03-08T00:24:19.783611", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419", "steps_executed": 2}}
+{"timestamp": "2026-03-08T00:24:19.814578", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_REQ_20260307_235046.md"}}
+{"timestamp": "2026-03-08T00:24:19.816853", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_REQ_20260308_002341.md"}}
+{"timestamp": "2026-03-08T00:24:19.819153", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419", "title": "Process: EMAIL_REQ_20260308_002341", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:19.820023", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "EMAIL_REQ_20260308_002341.md", "plan_id": "PLAN_20260308_002419", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:19.842038", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419"}}
+{"timestamp": "2026-03-08T00:24:19.842940", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419", "steps_executed": 2}}
+{"timestamp": "2026-03-08T00:24:19.869506", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_REQ_20260308_002341.md"}}
+{"timestamp": "2026-03-08T00:24:19.871131", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_REQ_20260307_225246.md"}}
+{"timestamp": "2026-03-08T00:24:19.876775", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419", "title": "Process: LINKEDIN_REQ_20260307_225246", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:19.878606", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "LINKEDIN_REQ_20260307_225246.md", "plan_id": "PLAN_20260308_002419", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:19.907237", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419"}}
+{"timestamp": "2026-03-08T00:24:19.908768", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419", "steps_executed": 2}}
+{"timestamp": "2026-03-08T00:24:19.931730", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_REQ_20260307_225246.md"}}
+{"timestamp": "2026-03-08T00:24:19.933451", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_REQ_20260307_235159.md"}}
+{"timestamp": "2026-03-08T00:24:19.935382", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419", "title": "Process: LINKEDIN_REQ_20260307_235159", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:19.936077", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "LINKEDIN_REQ_20260307_235159.md", "plan_id": "PLAN_20260308_002419", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:19.959964", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419"}}
+{"timestamp": "2026-03-08T00:24:19.960797", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419", "steps_executed": 2}}
+{"timestamp": "2026-03-08T00:24:19.984607", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_REQ_20260307_235159.md"}}
+{"timestamp": "2026-03-08T00:24:19.985733", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_REQ_20260308_002414.md"}}
+{"timestamp": "2026-03-08T00:24:19.987996", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419", "title": "Process: LINKEDIN_REQ_20260308_002414", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:19.988791", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "LINKEDIN_REQ_20260308_002414.md", "plan_id": "PLAN_20260308_002419", "steps": 4}}
+{"timestamp": "2026-03-08T00:24:20.006339", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419"}}
+{"timestamp": "2026-03-08T00:24:20.007006", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_002419", "steps_executed": 2}}
+{"timestamp": "2026-03-08T00:24:20.028151", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_REQ_20260308_002414.md"}}
+{"timestamp": "2026-03-08T00:33:54.586699", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_20260307_210927.md"}}
+{"timestamp": "2026-03-08T00:33:54.589892", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "title": "Process: EMAIL_20260307_210927", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.590870", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "EMAIL_20260307_210927.md", "plan_id": "PLAN_20260308_003354", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.622983", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.626739", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Move to Needs_Action", "skill": "move_vault_file", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.630370", "action_type": "email_draft_created", "actor": "qwen_agent_skills", "details": {"draft_id": "EMAIL_DRAFT_20260308_003354", "to": "pending_extraction", "subject": "pending_extraction"}}
+{"timestamp": "2026-03-08T00:33:54.631460", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Create Email Draft", "skill": "create_email_draft", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.634349", "action_type": "approval_request_created", "actor": "qwen_agent_skills", "details": {"approval_id": "APPROVAL_20260308_003354", "action_type": "send_email"}}
+{"timestamp": "2026-03-08T00:33:54.635577", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Request Approval", "skill": "create_approval_request", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.639583", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Mark as Complete", "skill": "move_vault_file", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.640641", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "steps_executed": 4, "total_steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.644349", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_20260307_210927.md"}}
+{"timestamp": "2026-03-08T00:33:54.645983", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_REQ_20260307_225233.md"}}
+{"timestamp": "2026-03-08T00:33:54.648249", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "title": "Process: EMAIL_REQ_20260307_225233", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.649041", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "EMAIL_REQ_20260307_225233.md", "plan_id": "PLAN_20260308_003354", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.669804", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.673827", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Move to Needs_Action", "skill": "move_vault_file", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.676192", "action_type": "email_draft_created", "actor": "qwen_agent_skills", "details": {"draft_id": "EMAIL_DRAFT_20260308_003354", "to": "pending_extraction", "subject": "pending_extraction"}}
+{"timestamp": "2026-03-08T00:33:54.677100", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Create Email Draft", "skill": "create_email_draft", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.679393", "action_type": "approval_request_created", "actor": "qwen_agent_skills", "details": {"approval_id": "APPROVAL_20260308_003354", "action_type": "send_email"}}
+{"timestamp": "2026-03-08T00:33:54.680372", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Request Approval", "skill": "create_approval_request", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.682948", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Mark as Complete", "skill": "move_vault_file", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.683823", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "steps_executed": 4, "total_steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.716219", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_REQ_20260307_225233.md"}}
+{"timestamp": "2026-03-08T00:33:54.718727", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_REQ_20260307_235046.md"}}
+{"timestamp": "2026-03-08T00:33:54.721431", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "title": "Process: EMAIL_REQ_20260307_235046", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.722558", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "EMAIL_REQ_20260307_235046.md", "plan_id": "PLAN_20260308_003354", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.742698", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.746389", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Move to Needs_Action", "skill": "move_vault_file", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.749051", "action_type": "email_draft_created", "actor": "qwen_agent_skills", "details": {"draft_id": "EMAIL_DRAFT_20260308_003354", "to": "pending_extraction", "subject": "pending_extraction"}}
+{"timestamp": "2026-03-08T00:33:54.749812", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Create Email Draft", "skill": "create_email_draft", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.751679", "action_type": "approval_request_created", "actor": "qwen_agent_skills", "details": {"approval_id": "APPROVAL_20260308_003354", "action_type": "send_email"}}
+{"timestamp": "2026-03-08T00:33:54.752381", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Request Approval", "skill": "create_approval_request", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.754907", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Mark as Complete", "skill": "move_vault_file", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.755692", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "steps_executed": 4, "total_steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.783497", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_REQ_20260307_235046.md"}}
+{"timestamp": "2026-03-08T00:33:54.784677", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_REQ_20260308_002341.md"}}
+{"timestamp": "2026-03-08T00:33:54.786418", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "title": "Process: EMAIL_REQ_20260308_002341", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.787171", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "EMAIL_REQ_20260308_002341.md", "plan_id": "PLAN_20260308_003354", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.804398", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.806670", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Move to Needs_Action", "skill": "move_vault_file", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.808817", "action_type": "email_draft_created", "actor": "qwen_agent_skills", "details": {"draft_id": "EMAIL_DRAFT_20260308_003354", "to": "pending_extraction", "subject": "pending_extraction"}}
+{"timestamp": "2026-03-08T00:33:54.809507", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Create Email Draft", "skill": "create_email_draft", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.811135", "action_type": "approval_request_created", "actor": "qwen_agent_skills", "details": {"approval_id": "APPROVAL_20260308_003354", "action_type": "send_email"}}
+{"timestamp": "2026-03-08T00:33:54.811744", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Request Approval", "skill": "create_approval_request", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.813740", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Mark as Complete", "skill": "move_vault_file", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.814437", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "steps_executed": 4, "total_steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.842311", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_REQ_20260308_002341.md"}}
+{"timestamp": "2026-03-08T00:33:54.844590", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_REQ_20260307_225246.md"}}
+{"timestamp": "2026-03-08T00:33:54.846627", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "title": "Process: LINKEDIN_REQ_20260307_225246", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.847447", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "LINKEDIN_REQ_20260307_225246.md", "plan_id": "PLAN_20260308_003354", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.886211", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.889033", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Move to Needs_Action", "skill": "move_vault_file", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.892034", "action_type": "linkedin_post_draft_created", "actor": "qwen_agent_skills", "details": {"post_id": "LINKEDIN_POST_20260308_003354", "type": "sales"}}
+{"timestamp": "2026-03-08T00:33:54.893110", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Create LinkedIn Post Draft", "skill": "create_linkedin_post", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.895907", "action_type": "approval_request_created", "actor": "qwen_agent_skills", "details": {"approval_id": "APPROVAL_20260308_003354", "action_type": "post_linkedin"}}
+{"timestamp": "2026-03-08T00:33:54.896723", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Request Approval", "skill": "create_approval_request", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.899319", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Mark as Complete", "skill": "move_vault_file", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.900086", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "steps_executed": 4, "total_steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.938875", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_REQ_20260307_225246.md"}}
+{"timestamp": "2026-03-08T00:33:54.941208", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_REQ_20260307_235159.md"}}
+{"timestamp": "2026-03-08T00:33:54.944067", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "title": "Process: LINKEDIN_REQ_20260307_235159", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.944910", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "LINKEDIN_REQ_20260307_235159.md", "plan_id": "PLAN_20260308_003354", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.976259", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:54.979158", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Move to Needs_Action", "skill": "move_vault_file", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.981593", "action_type": "linkedin_post_draft_created", "actor": "qwen_agent_skills", "details": {"post_id": "LINKEDIN_POST_20260308_003354", "type": "sales"}}
+{"timestamp": "2026-03-08T00:33:54.982344", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Create LinkedIn Post Draft", "skill": "create_linkedin_post", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.984743", "action_type": "approval_request_created", "actor": "qwen_agent_skills", "details": {"approval_id": "APPROVAL_20260308_003354", "action_type": "post_linkedin"}}
+{"timestamp": "2026-03-08T00:33:54.986021", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Request Approval", "skill": "create_approval_request", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.988581", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "step": "Mark as Complete", "skill": "move_vault_file", "success": true}}
+{"timestamp": "2026-03-08T00:33:54.989407", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003354", "steps_executed": 4, "total_steps": 4}}
+{"timestamp": "2026-03-08T00:33:55.020575", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_REQ_20260307_235159.md"}}
+{"timestamp": "2026-03-08T00:33:55.022108", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_REQ_20260308_002414.md"}}
+{"timestamp": "2026-03-08T00:33:55.024870", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003355", "title": "Process: LINKEDIN_REQ_20260308_002414", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:55.025739", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "LINKEDIN_REQ_20260308_002414.md", "plan_id": "PLAN_20260308_003355", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:55.061937", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003355", "steps": 4}}
+{"timestamp": "2026-03-08T00:33:55.064489", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003355", "step": "Move to Needs_Action", "skill": "move_vault_file", "success": true}}
+{"timestamp": "2026-03-08T00:33:55.066745", "action_type": "linkedin_post_draft_created", "actor": "qwen_agent_skills", "details": {"post_id": "LINKEDIN_POST_20260308_003355", "type": "sales"}}
+{"timestamp": "2026-03-08T00:33:55.067505", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003355", "step": "Create LinkedIn Post Draft", "skill": "create_linkedin_post", "success": true}}
+{"timestamp": "2026-03-08T00:33:55.069910", "action_type": "approval_request_created", "actor": "qwen_agent_skills", "details": {"approval_id": "APPROVAL_20260308_003355", "action_type": "post_linkedin"}}
+{"timestamp": "2026-03-08T00:33:55.070927", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003355", "step": "Request Approval", "skill": "create_approval_request", "success": true}}
+{"timestamp": "2026-03-08T00:33:55.073516", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003355", "step": "Mark as Complete", "skill": "move_vault_file", "success": true}}
+{"timestamp": "2026-03-08T00:33:55.074327", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_003355", "steps_executed": 4, "total_steps": 4}}
+{"timestamp": "2026-03-08T00:33:55.099539", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_REQ_20260308_002414.md"}}
+{"timestamp": "2026-03-08T00:44:01.435293", "action_type": "linkedin_posted_via_mcp", "actor": "qwen_agent_skills", "details": {"post_path": "Approved\\APPROVAL_20260308_003354.md"}}
+{"timestamp": "2026-03-08T00:44:01.440001", "action_type": "approved_action_completed", "actor": "qwen_agent_skills", "details": {"file": "APPROVAL_20260308_003354.md", "type": "approval_request"}}
+{"timestamp": "2026-03-08T00:44:01.450014", "action_type": "linkedin_posted_via_mcp", "actor": "qwen_agent_skills", "details": {"post_path": "Approved\\APPROVAL_20260308_003355.md"}}
+{"timestamp": "2026-03-08T00:44:01.453433", "action_type": "approved_action_completed", "actor": "qwen_agent_skills", "details": {"file": "APPROVAL_20260308_003355.md", "type": "approval_request"}}
+{"timestamp": "2026-03-08T00:44:01.497190", "action_type": "email_sent_via_mcp", "actor": "qwen_agent_skills", "details": {"draft_path": "..\\Approved\\EMAIL_DRAFT_20260307_211456.md"}}
+{"timestamp": "2026-03-08T00:44:01.500358", "action_type": "approved_action_completed", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_DRAFT_20260307_211456.md", "type": "email_draft"}}
+{"timestamp": "2026-03-08T00:44:01.523294", "action_type": "generic_action_approved", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_20260307_233427.md"}}
+{"timestamp": "2026-03-08T00:44:01.527274", "action_type": "approved_action_completed", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_20260307_233427.md", "type": "social_media"}}
+{"timestamp": "2026-03-08T00:44:01.551831", "action_type": "linkedin_posted_via_mcp", "actor": "qwen_agent_skills", "details": {"post_path": "..\\Approved\\LINKEDIN_POST_20260307_211740.md"}}
+{"timestamp": "2026-03-08T00:44:01.555985", "action_type": "approved_action_completed", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_POST_20260307_211740.md", "type": "linkedin_post_draft"}}
+{"timestamp": "2026-03-08T00:44:01.582567", "action_type": "linkedin_posted_via_mcp", "actor": "qwen_agent_skills", "details": {"post_path": "..\\Approved\\LINKEDIN_POST_20260308_003354.md"}}
+{"timestamp": "2026-03-08T00:44:01.585336", "action_type": "approved_action_completed", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_POST_20260308_003354.md", "type": "linkedin_post_draft"}}
+{"timestamp": "2026-03-08T00:44:01.610837", "action_type": "rejected_action_archived", "actor": "qwen_agent_skills", "details": {"file": "APPROVAL_email_Test Automation - Reply Needed_20260304_224142.md"}}
+{"timestamp": "2026-03-08T00:44:01.613629", "action_type": "rejected_action_archived", "actor": "qwen_agent_skills", "details": {"file": "APPROVAL_email_Test Email Sending_20260304_224142.md"}}
+{"timestamp": "2026-03-08T00:44:01.617094", "action_type": "rejected_action_archived", "actor": "qwen_agent_skills", "details": {"file": "APPROVAL_email_testing replying email_20260304_224142.md"}}
+{"timestamp": "2026-03-08T01:12:53.794126", "action_type": "email_sent_via_mcp", "actor": "qwen_agent_skills", "details": {"draft_path": "..\\Approved\\EMAIL_REAL_TEST_20260308_011500.md"}}
+{"timestamp": "2026-03-08T01:12:53.798896", "action_type": "approved_action_completed", "actor": "qwen_agent_skills", "details": {"file": "EMAIL_REAL_TEST_20260308_011500.md", "type": "email_draft"}}
+{"timestamp": "2026-03-08T01:12:53.871343", "action_type": "linkedin_posted_via_mcp", "actor": "qwen_agent_skills", "details": {"post_path": "..\\Approved\\LINKEDIN_REAL_TEST_20260308_011500.md"}}
+{"timestamp": "2026-03-08T01:12:53.874369", "action_type": "approved_action_completed", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_REAL_TEST_20260308_011500.md", "type": "linkedin_post_draft"}}
+{"timestamp": "2026-03-08T14:25:02.438788", "action_type": "email_sent_via_gmail_api_real", "actor": "qwen_agent_skills", "details": {"draft_path": "Approved/EMAIL_DIRECT_TEST.md", "to": "mygamingchanal786@gmail.com", "subject": "DIRECT TEST - AI Employee Email", "message_id": "19cccc3af6c55e6f"}}
+{"timestamp": "2026-03-08T14:41:26.598909", "action_type": "task_read", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_SILVER_TIER_TEST.md"}}
+{"timestamp": "2026-03-08T14:41:26.609429", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_144126", "title": "Process: LINKEDIN_SILVER_TIER_TEST", "steps": 4}}
+{"timestamp": "2026-03-08T14:41:26.610884", "action_type": "plan_created", "actor": "qwen_agent_skills", "details": {"task": "LINKEDIN_SILVER_TIER_TEST.md", "plan_id": "PLAN_20260308_144126", "steps": 4}}
+{"timestamp": "2026-03-08T14:41:26.659662", "action_type": "plan_execution_started", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_144126", "steps": 4}}
+{"timestamp": "2026-03-08T14:41:26.663500", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_144126", "step": "Move to Needs_Action", "skill": "move_vault_file", "success": true}}
+{"timestamp": "2026-03-08T14:41:26.667408", "action_type": "linkedin_post_draft_created", "actor": "qwen_agent_skills", "details": {"post_id": "LINKEDIN_POST_20260308_144126", "type": "sales"}}
+{"timestamp": "2026-03-08T14:41:26.668688", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_144126", "step": "Create LinkedIn Post Draft", "skill": "create_linkedin_post", "success": true}}
+{"timestamp": "2026-03-08T14:41:26.673643", "action_type": "approval_request_created", "actor": "qwen_agent_skills", "details": {"approval_id": "APPROVAL_20260308_144126", "action_type": "post_linkedin"}}
+{"timestamp": "2026-03-08T14:41:26.675302", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_144126", "step": "Request Approval", "skill": "create_approval_request", "success": true}}
+{"timestamp": "2026-03-08T14:41:26.680787", "action_type": "step_executed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_144126", "step": "Mark as Complete", "skill": "move_vault_file", "success": true}}
+{"timestamp": "2026-03-08T14:41:26.682131", "action_type": "plan_execution_completed", "actor": "qwen_agent_skills", "details": {"plan_id": "PLAN_20260308_144126", "steps_executed": 4, "total_steps": 4}}
+{"timestamp": "2026-03-08T14:41:26.728321", "action_type": "task_completed", "actor": "qwen_agent_skills", "details": {"file": "LINKEDIN_SILVER_TIER_TEST.md"}}

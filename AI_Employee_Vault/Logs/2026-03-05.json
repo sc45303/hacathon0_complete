@@ -1,0 +1,837 @@
+[
+  {
+    "timestamp": "2026-03-05T00:04:39.279165",
+    "action_type": "email_sent",
+    "actor": "approval_processor",
+    "target": "email_send",
+    "parameters": {
+      "file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Approved\\APPROVAL_email_Please send me over class timi_20260304_235512.md",
+      "type": "approval_request",
+      "amount": null,
+      "recipient": ""
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:20:25.845324",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cba08905511d5d.md"
+    ],
+    "parameters": {
+      "files_count": 1,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:20:26.034332",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Test Automation - Reply Needed_20260305_002026.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:20:26.049342",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Test Email Sending_20260305_002026.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:20:26.062191",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_testing replying email_20260305_002026.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:20:26.080208",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Important notice from GIAIC_20260305_002026.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:20:26.091633",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Please send me over class timi_20260305_002026.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:20:33.808639",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cba08905511d5d.md"
+    ],
+    "parameters": {
+      "files_count": 1,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:24:30.869783",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Test Automation - Reply Needed_20260305_002430.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:24:30.897919",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Test Email Sending_20260305_002430.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:24:30.918543",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_testing replying email_20260305_002430.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:24:30.942927",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Important notice from GIAIC_20260305_002430.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:24:30.971061",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Please send me over class timi_20260305_002430.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:25:12.962756",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Test Automation - Reply Needed_20260305_002512.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:25:12.992694",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Test Email Sending_20260305_002512.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:25:13.020156",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_testing replying email_20260305_002512.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:25:13.050531",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Important notice from GIAIC_20260305_002513.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:25:13.078757",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Please send me over class timi_20260305_002513.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:26:39.072273",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Test Automation - Reply Needed_20260305_002639.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:26:39.103028",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Test Email Sending_20260305_002639.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:26:39.137106",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_testing replying email_20260305_002639.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:26:39.182674",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Important notice from GIAIC_20260305_002639.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:26:39.237153",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Please send me over class timi_20260305_002639.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:28:19.492442",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Test Automation - Reply Needed_20260305_002819.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:28:19.530608",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Test Email Sending_20260305_002819.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:28:19.568818",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_testing replying email_20260305_002819.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:28:19.608857",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Important notice from GIAIC_20260305_002819.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:28:19.638655",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Please send me over class timi_20260305_002819.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:29:11.480514",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Test Automation - Reply Needed_20260305_002911.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:29:11.508914",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Test Email Sending_20260305_002911.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:29:11.538017",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_testing replying email_20260305_002911.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:29:11.567917",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Important notice from GIAIC_20260305_002911.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:29:11.648665",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Please send me over class timi_20260305_002911.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T00:29:51.394145",
+    "action_type": "email_sent",
+    "actor": "approval_processor",
+    "target": "email_send",
+    "parameters": {
+      "file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Approved\\APPROVAL_email_Please send me over class timi_20260305_002911.md",
+      "type": "approval_request",
+      "amount": null,
+      "recipient": ""
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T01:02:00.168659",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Suhail Khan <sc3078745@gmail.com>",
+    "parameters": {
+      "subject": "important notice form giaic",
+      "gmail_id": "19cba6a08bcadd23",
+      "priority": "high"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cba6a08bcadd23.md"
+  },
+  {
+    "timestamp": "2026-03-05T21:10:23.082738",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Indeed <alert@indeed.com>",
+    "parameters": {
+      "subject": "1 new junior front end developer job in Karachi",
+      "gmail_id": "19cbebe7c578fb89",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cbebe7c578fb89.md"
+  },
+  {
+    "timestamp": "2026-03-05T21:10:23.583882",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Indeed <alert@indeed.com>",
+    "parameters": {
+      "subject": "1 new front end developer job in Karachi",
+      "gmail_id": "19cbe2190654f3b6",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cbe2190654f3b6.md"
+  },
+  {
+    "timestamp": "2026-03-05T21:10:23.992208",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Faizan Ahmed <faizan_ahmed@saylaniwelfare.com>",
+    "parameters": {
+      "subject": "Subject: \u26a1 Complete Your Modern AI Course \u2013 Deadline 8th March! \u26a1",
+      "gmail_id": "19cbdd72afc7b659",
+      "priority": "high"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cbdd72afc7b659.md"
+  },
+  {
+    "timestamp": "2026-03-05T21:10:24.552169",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "\"DeepLearning.AI\" <hello@deeplearning.ai>",
+    "parameters": {
+      "subject": "Learn to build and train an LLM with JAX",
+      "gmail_id": "19cbca11489b6583",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cbca11489b6583.md"
+  },
+  {
+    "timestamp": "2026-03-05T21:10:25.097223",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Zoom <teamzoom@e.zoom.us>",
+    "parameters": {
+      "subject": "The power of AI notetaking. Available where you meet.",
+      "gmail_id": "19cbbc01f6a12e08",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cbbc01f6a12e08.md"
+  },
+  {
+    "timestamp": "2026-03-05T21:10:25.546335",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Matt Palmer <matt@mail.replit.com>",
+    "parameters": {
+      "subject": "\ud83d\ude80 February Replit Product Updates",
+      "gmail_id": "19cbb1d3193fad19",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cbb1d3193fad19.md"
+  },
+  {
+    "timestamp": "2026-03-05T21:10:26.108820",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Job alerts from Google <notify-noreply@google.com>",
+    "parameters": {
+      "subject": "2 new jobs for \u2018full stack developer jobs in karachi \u2019 - 4 Mar",
+      "gmail_id": "19cbaba0440ccf82",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cbaba0440ccf82.md"
+  },
+  {
+    "timestamp": "2026-03-05T21:12:22.445769",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "My gaming Chanal <mygamingchanal786@gmail.com>",
+    "parameters": {
+      "subject": "hi suhail",
+      "gmail_id": "19cbec5199489722",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cbec5199489722.md"
+  },
+  {
+    "timestamp": "2026-03-05T21:14:34.028037",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cbaba0440ccf82.md",
+      "EMAIL_19cbb1d3193fad19.md",
+      "EMAIL_19cbbc01f6a12e08.md",
+      "EMAIL_19cbca11489b6583.md",
+      "EMAIL_19cbdd72afc7b659.md",
+      "EMAIL_19cbe2190654f3b6.md",
+      "EMAIL_19cbebe7c578fb89.md",
+      "EMAIL_19cbec5199489722.md"
+    ],
+    "parameters": {
+      "files_count": 8,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T21:41:33.309753",
+    "action_type": "email_sent",
+    "actor": "approval_processor",
+    "target": "email_send",
+    "parameters": {
+      "file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Approved\\APPROVAL_email_Important notice from GIAIC_20260305_002911.md",
+      "type": "approval_request",
+      "amount": null,
+      "recipient": ""
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T21:41:34.791305",
+    "action_type": "email_sent",
+    "actor": "approval_processor",
+    "target": "email_send",
+    "parameters": {
+      "file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Approved\\APPROVAL_email_Test Automation - Reply Needed_20260305_002911.md",
+      "type": "approval_request",
+      "amount": null,
+      "recipient": ""
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T21:41:36.068835",
+    "action_type": "email_sent",
+    "actor": "approval_processor",
+    "target": "email_send",
+    "parameters": {
+      "file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Approved\\APPROVAL_email_Test Email Sending_20260305_002911.md",
+      "type": "approval_request",
+      "amount": null,
+      "recipient": ""
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T21:41:37.863167",
+    "action_type": "email_sent",
+    "actor": "approval_processor",
+    "target": "email_send",
+    "parameters": {
+      "file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Approved\\APPROVAL_email_testing replying email_20260305_002911.md",
+      "type": "approval_request",
+      "amount": null,
+      "recipient": ""
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T22:07:57.559285",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "My gaming Chanal <mygamingchanal786@gmail.com>",
+    "parameters": {
+      "subject": "hi suhail",
+      "gmail_id": "19cbeefa3be03179",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cbeefa3be03179.md"
+  },
+  {
+    "timestamp": "2026-03-05T22:07:57.994508",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "My gaming Chanal <mygamingchanal786@gmail.com>",
+    "parameters": {
+      "subject": "HI Suhail Iam Ahmed",
+      "gmail_id": "19cbee1565ce8090",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cbee1565ce8090.md"
+  },
+  {
+    "timestamp": "2026-03-05T22:07:58.390365",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "sc3078745@gmail.com",
+    "parameters": {
+      "subject": "Re: testing replying email",
+      "gmail_id": "19cbee0468ddc607",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cbee0468ddc607.md"
+  },
+  {
+    "timestamp": "2026-03-05T22:07:58.749995",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "sc3078745@gmail.com",
+    "parameters": {
+      "subject": "Re: Test Email Sending",
+      "gmail_id": "19cbee041a88968a",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cbee041a88968a.md"
+  },
+  {
+    "timestamp": "2026-03-05T22:07:59.131664",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "sc3078745@gmail.com",
+    "parameters": {
+      "subject": "Re: Test Automation - Reply Needed",
+      "gmail_id": "19cbee03c370d31f",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cbee03c370d31f.md"
+  },
+  {
+    "timestamp": "2026-03-05T22:13:35.895094",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cbee03c370d31f.md",
+      "EMAIL_19cbee041a88968a.md",
+      "EMAIL_19cbee0468ddc607.md",
+      "EMAIL_19cbee1565ce8090.md",
+      "EMAIL_19cbeefa3be03179.md"
+    ],
+    "parameters": {
+      "files_count": 5,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T22:13:37.291134",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_hi suhail_20260305_221337.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T22:13:47.421644",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cbee03c370d31f.md",
+      "EMAIL_19cbee041a88968a.md",
+      "EMAIL_19cbee0468ddc607.md",
+      "EMAIL_19cbee1565ce8090.md",
+      "EMAIL_19cbeefa3be03179.md"
+    ],
+    "parameters": {
+      "files_count": 5,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T22:18:01.026518",
+    "action_type": "email_sent",
+    "actor": "approval_processor",
+    "target": "email_send",
+    "parameters": {
+      "file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Approved\\APPROVAL_email_hi suhail_20260305_221337.md",
+      "type": "approval_request",
+      "amount": null,
+      "recipient": ""
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T22:40:13.096261",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "My gaming Chanal <mygamingchanal786@gmail.com>",
+    "parameters": {
+      "subject": "Gmail reply testing",
+      "gmail_id": "19cbf15e388908dd",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cbf15e388908dd.md"
+  },
+  {
+    "timestamp": "2026-03-05T22:41:22.094804",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cbf15e388908dd.md"
+    ],
+    "parameters": {
+      "files_count": 1,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T22:56:07.509718",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Gmail reply testing_20260305_225607.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T22:58:56.680841",
+    "action_type": "email_sent",
+    "actor": "approval_processor",
+    "target": "email_send",
+    "parameters": {
+      "file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Approved\\APPROVAL_email_Gmail reply testing_20260305_225607.md",
+      "type": "approval_request",
+      "amount": null,
+      "recipient": ""
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T23:02:47.190822",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "My gaming Chanal <mygamingchanal786@gmail.com>",
+    "parameters": {
+      "subject": "Re: Gmail reply testing",
+      "gmail_id": "19cbf29c2402b80a",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cbf29c2402b80a.md"
+  },
+  {
+    "timestamp": "2026-03-05T23:05:52.768072",
+    "action_type": "plan_created",
+    "actor": "plan_generator",
+    "target": "test_task.md",
+    "parameters": {
+      "task_type": "email_reply",
+      "complexity": "complex",
+      "estimated_steps": 2,
+      "file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Plans\\PLAN_20260305_230552_test_task.md.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T23:06:09.496934",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cbf29c2402b80a.md"
+    ],
+    "parameters": {
+      "files_count": 1,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T23:06:35.779825",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cbf29c2402b80a.md"
+    ],
+    "parameters": {
+      "files_count": 1,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T23:15:16.419045",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Indeed <donotreply@match.indeed.com>",
+    "parameters": {
+      "subject": "IT Support Intern @ Nexiatech",
+      "gmail_id": "19cbf3560619b75e",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Needs_Action\\email\\EMAIL_19cbf3560619b75e.md"
+  },
+  {
+    "timestamp": "2026-03-05T23:16:14.362178",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cbf3560619b75e.md"
+    ],
+    "parameters": {
+      "files_count": 1,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-05T23:19:00.538184",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cbf3560619b75e.md"
+    ],
+    "parameters": {
+      "files_count": 1,
+      "dry_run": false
+    },
+    "result": "success"
+  }
+]

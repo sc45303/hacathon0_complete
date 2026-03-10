@@ -1,0 +1,116 @@
+2026-03-01 22:14:37,923 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-01 22:14:37,926 - PlanGenerator - INFO - Found 1 files in Needs_Action/
+2026-03-01 22:14:37,929 - PlanGenerator - INFO - Analyzed COMPLEX_invoice_request.md: simple, 2 steps, 6 min
+2026-03-01 22:14:37,929 - PlanGenerator - INFO - Simple task (no plan needed): COMPLEX_invoice_request.md
+2026-03-01 23:56:10,094 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-01 23:56:10,096 - PlanGenerator - INFO - Found 3 files in Needs_Action/
+2026-03-01 23:56:10,099 - PlanGenerator - INFO - Analyzed COMPLEX_invoice_request.md: simple, 2 steps, 6 min
+2026-03-01 23:56:10,100 - PlanGenerator - INFO - Simple task (no plan needed): COMPLEX_invoice_request.md
+2026-03-01 23:56:10,160 - PlanGenerator - INFO - Analyzed FILE_test.md: complex, 4 steps, 18 min
+2026-03-01 23:56:10,167 - PlanGenerator - INFO - Generated plan: PLAN_20260301_235610_FILE_test.md.md
+2026-03-01 23:56:10,170 - PlanGenerator - ERROR - Error logging action: 'dict' object has no attribute 'append'
+2026-03-01 23:56:10,173 - PlanGenerator - INFO - Analyzed test.md: simple, 2 steps, 6 min
+2026-03-01 23:56:10,175 - PlanGenerator - INFO - Simple task (no plan needed): test.md
+2026-03-01 23:56:10,176 - PlanGenerator - INFO - Created 1 new plans
+2026-03-02 02:06:43,934 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-02 02:06:43,938 - PlanGenerator - INFO - Found 1 files in Needs_Action/
+2026-03-02 02:06:43,945 - PlanGenerator - INFO - Analyzed test_auto_executor.md: simple, 2 steps, 6 min
+2026-03-02 02:06:43,946 - PlanGenerator - INFO - Simple task (no plan needed): test_auto_executor.md
+2026-03-02 02:15:29,034 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-02 02:15:29,035 - PlanGenerator - INFO - Found 2 files in Needs_Action/
+2026-03-02 02:15:29,038 - PlanGenerator - INFO - Analyzed test_auto_executor.md: simple, 2 steps, 6 min
+2026-03-02 02:15:29,039 - PlanGenerator - INFO - Simple task (no plan needed): test_auto_executor.md
+2026-03-02 02:15:29,041 - PlanGenerator - INFO - Analyzed test_auto_final.md: simple, 2 steps, 6 min
+2026-03-02 02:15:29,041 - PlanGenerator - INFO - Simple task (no plan needed): test_auto_final.md
+2026-03-02 03:51:45,263 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-02 03:51:45,266 - PlanGenerator - INFO - Found 2 files in Needs_Action/
+2026-03-02 03:51:45,270 - PlanGenerator - INFO - Analyzed FILE_test_correct_inbox.md: complex, 4 steps, 18 min
+2026-03-02 03:51:45,292 - PlanGenerator - INFO - Generated plan: PLAN_20260302_035145_FILE_test_correct_inbox.md.md
+2026-03-02 03:51:45,344 - PlanGenerator - INFO - Analyzed FILE_test_final.md: complex, 4 steps, 18 min
+2026-03-02 03:51:45,346 - PlanGenerator - INFO - Generated plan: PLAN_20260302_035145_FILE_test_final.md.md
+2026-03-02 03:51:45,368 - PlanGenerator - INFO - Created 2 new plans
+2026-03-03 14:32:19,602 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-03 14:32:19,604 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-03 15:00:11,208 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-03 15:00:11,209 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-03 17:47:31,497 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-03 17:47:31,501 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-03 17:47:58,628 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-03 17:47:58,629 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-03 18:15:51,385 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-03 18:15:51,386 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-03 22:06:10,429 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-03 22:06:10,431 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-03 22:41:45,464 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-03 22:41:45,468 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-03 22:46:45,686 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-03 22:46:45,690 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-03 22:47:41,347 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-03 22:47:41,351 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-03 23:11:45,531 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-03 23:11:45,532 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-04 00:18:27,651 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-04 00:18:27,652 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-04 00:21:45,841 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-04 00:21:45,916 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-04 01:12:07,615 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-04 01:12:07,617 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-04 22:12:26,466 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-04 22:12:26,471 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-04 22:12:26,545 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-04 22:12:26,579 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-04 22:13:38,175 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-04 22:13:38,178 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-04 22:19:48,609 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-04 22:19:48,613 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-04 23:27:41,296 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-04 23:27:41,297 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-04 23:27:49,557 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-04 23:27:49,558 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-04 23:54:35,167 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-04 23:54:35,168 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-04 23:54:36,701 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-04 23:54:36,701 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-05 00:19:40,408 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-05 00:19:40,409 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-05 00:19:47,277 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-05 00:19:47,278 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-05 21:13:23,000 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-05 21:13:23,002 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-05 22:11:45,257 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-05 22:11:45,259 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-05 22:12:54,654 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-05 22:12:54,657 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-05 22:40:42,231 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-05 22:40:42,243 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-05 23:05:11,479 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-05 23:05:11,480 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-05 23:05:45,135 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-05 23:05:45,136 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-05 23:05:52,763 - PlanGenerator - INFO - Analyzed test_task.md: complex, 2 steps, 9 min
+2026-03-05 23:05:52,766 - PlanGenerator - INFO - Generated plan: PLAN_20260305_230552_test_task.md.md
+2026-03-05 23:05:52,771 - PlanGenerator - INFO - All tests passed
+2026-03-05 23:15:21,171 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-05 23:15:21,183 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-05 23:15:47,212 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-05 23:15:47,213 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-06 14:12:41,025 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-06 14:12:41,027 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-07 12:21:46,015 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-07 12:21:46,017 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-07 12:26:45,569 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-07 12:26:45,571 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-09 21:16:44,902 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-09 21:16:44,905 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-09 21:21:46,104 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-09 21:21:46,106 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-09 22:36:45,704 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-09 22:36:45,707 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-09 22:41:45,405 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-09 22:41:45,407 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-09 22:46:45,549 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-09 22:46:45,551 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-09 22:51:45,441 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-09 22:51:45,443 - PlanGenerator - INFO - Found 0 files in Needs_Action/
+2026-03-09 22:56:45,186 - PlanGenerator - INFO - Starting Plan Generator
+2026-03-09 22:56:45,198 - PlanGenerator - INFO - Found 0 files in Needs_Action/

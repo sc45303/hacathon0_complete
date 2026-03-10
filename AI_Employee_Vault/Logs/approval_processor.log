@@ -1,0 +1,1983 @@
+2026-03-03 15:03:16,700 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 4, column 12:
+    subject: Re: Class Timing Changed - Acknowl ... 
+               ^
+2026-03-03 15:03:32,495 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-03 18:18:22,548 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 18:18:22,550 - ApprovalProcessor - INFO - Found 2 approved files to process
+2026-03-03 18:18:22,553 - ApprovalProcessor - INFO - Executing action: email_send
+2026-03-03 18:18:22,553 - ApprovalProcessor - INFO - Sending email to sc3078745@gmail.com with subject: Re: Class Timing Changed - Acknowledged
+2026-03-03 18:18:24,741 - ApprovalProcessor - ERROR - Error sending email via Gmail API: ('invalid_scope: Bad Request', {'error': 'invalid_scope', 'error_description': 'Bad Request'})
+2026-03-03 18:18:24,744 - ApprovalProcessor - ERROR - Failed to send email via Email MCP
+2026-03-03 18:18:24,753 - ApprovalProcessor - ERROR - Failed to process: APPROVAL_email_reply_class_timing.md
+2026-03-03 18:18:24,760 - ApprovalProcessor - INFO - Executing action: file_processing
+2026-03-03 18:18:24,762 - ApprovalProcessor - WARNING - Unknown action type: file_processing
+2026-03-03 18:18:24,763 - ApprovalProcessor - ERROR - Failed to process: APPROVAL_file_processing_20260303_181704.md
+2026-03-03 23:09:17,850 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:10:18,467 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:11:18,907 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:12:19,525 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:13:19,976 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:14:20,471 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:15:21,155 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:16:22,016 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:17:22,847 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:18:23,391 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:19:23,735 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:20:24,226 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:21:24,987 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:22:25,615 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:23:26,043 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:24:26,480 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:25:27,026 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:26:27,642 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:27:28,162 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:28:28,732 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:29:29,430 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:30:30,105 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:31:30,751 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:32:31,193 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:33:31,754 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:34:32,053 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:35:32,621 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:36:33,150 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:37:33,646 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:38:34,321 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:39:35,077 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:40:35,541 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:41:36,099 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:42:36,715 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:43:37,407 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:44:38,003 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:45:38,573 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:46:39,320 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:47:40,020 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:48:40,625 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:49:41,297 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:50:42,168 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:51:42,747 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:52:43,325 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:53:43,839 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:54:44,881 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:55:46,214 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:56:46,648 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:57:47,306 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:58:47,624 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-03 23:59:48,591 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 00:00:49,818 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 00:01:50,078 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 00:02:50,346 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 00:09:00,830 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 01:28:23,528 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 01:28:23,551 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-04 01:28:23,806 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 4, column 12:
+    subject: Re: testing email automation
+               ^
+2026-03-04 01:28:23,808 - ApprovalProcessor - ERROR - Failed to parse: APPROVAL_email_test_automation.md
+2026-03-04 01:28:56,289 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 01:28:56,291 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-04 01:28:56,293 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 4, column 12:
+    subject: Re: testing email automation
+               ^
+2026-03-04 01:28:56,293 - ApprovalProcessor - ERROR - Failed to parse: APPROVAL_email_test_automation.md
+2026-03-04 01:29:10,595 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 01:29:10,601 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-04 01:29:10,605 - ApprovalProcessor - INFO - Executing action: email_send
+2026-03-04 01:29:10,606 - ApprovalProcessor - INFO - Sending email to sc3078745@gmail.com with subject: testing email automation
+2026-03-04 01:29:18,752 - ApprovalProcessor - INFO - Email sent successfully. Message ID: 19cb564056cba521
+2026-03-04 01:29:18,760 - ApprovalProcessor - INFO - Email sent successfully to sc3078745@gmail.com
+2026-03-04 01:29:18,775 - ApprovalProcessor - INFO - Processed and archived: APPROVAL_email_test_automation.md
+2026-03-04 22:12:25,242 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:12:25,243 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:13:30,125 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:13:30,132 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:13:36,113 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:13:36,113 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:14:32,342 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:14:32,343 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:14:37,351 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:14:37,352 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:15:33,782 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:15:33,783 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:15:41,039 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:15:41,044 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:16:35,019 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:16:35,020 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:16:44,894 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:16:44,899 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:17:37,508 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:17:37,509 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:17:46,611 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:17:46,612 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:18:39,491 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:18:39,492 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:18:48,065 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:18:48,066 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:19:40,289 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:19:40,291 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:19:47,577 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:19:47,578 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:20:41,141 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:20:41,144 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:20:48,143 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:20:48,144 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:21:42,073 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:21:42,074 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:21:49,126 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:21:49,127 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:22:42,836 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:22:42,839 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:22:49,850 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:22:49,851 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:23:44,756 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:23:44,762 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:23:51,121 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:23:51,123 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:24:46,119 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:24:46,120 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:24:52,285 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:24:52,286 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:25:48,834 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:25:48,835 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:25:53,756 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:25:53,757 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:26:49,823 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:26:49,826 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:26:54,679 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:26:54,679 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:27:50,470 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:27:50,471 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:27:55,231 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:27:55,231 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:28:50,938 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:28:50,938 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:28:55,745 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:28:55,746 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:29:51,296 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:29:51,297 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:29:56,139 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:29:56,139 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:30:51,915 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:30:51,916 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:30:56,776 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:30:56,777 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:31:52,461 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:31:52,462 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:31:57,442 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:31:57,443 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:32:52,746 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:32:52,746 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:32:57,858 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:32:57,858 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:33:53,168 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:33:53,168 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:33:58,236 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:33:58,236 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:34:53,544 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:34:53,545 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:34:58,890 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:34:58,891 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:35:53,871 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:35:53,872 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:36:48,180 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:36:48,181 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:36:48,255 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:36:48,256 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-04 22:36:48,258 - ApprovalProcessor - INFO - Executing action: email_send
+2026-03-04 22:36:48,258 - ApprovalProcessor - INFO - Sending email to  with subject: 
+2026-03-04 22:36:54,401 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:36:54,402 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:36:54,412 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:36:54,412 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-04 22:36:54,414 - ApprovalProcessor - INFO - Executing action: email_send
+2026-03-04 22:36:54,414 - ApprovalProcessor - INFO - Sending email to  with subject: 
+2026-03-04 22:36:54,421 - ApprovalProcessor - ERROR - Error sending email via Gmail API: <HttpError 400 when requesting https://gmail.googleapis.com/gmail/v1/users/me/messages/send?alt=json returned "Recipient address required". Details: "[{'message': 'Recipient address required', 'domain': 'global', 'reason': 'invalidArgument'}]">
+2026-03-04 22:36:54,422 - ApprovalProcessor - ERROR - Failed to send email via Email MCP
+2026-03-04 22:36:54,449 - ApprovalProcessor - ERROR - Failed to process: APPROVAL_email_Important notice from GIAIC_20260304_223554.md
+2026-03-04 22:36:59,362 - ApprovalProcessor - ERROR - Error sending email via Gmail API: <HttpError 400 when requesting https://gmail.googleapis.com/gmail/v1/users/me/messages/send?alt=json returned "Recipient address required". Details: "[{'message': 'Recipient address required', 'domain': 'global', 'reason': 'invalidArgument'}]">
+2026-03-04 22:36:59,363 - ApprovalProcessor - ERROR - Failed to send email via Email MCP
+2026-03-04 22:36:59,421 - ApprovalProcessor - ERROR - Failed to process: APPROVAL_email_Important notice from GIAIC_20260304_223554.md
+2026-03-04 22:37:54,940 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:37:54,940 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:37:54,948 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:37:54,949 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-04 22:37:54,951 - ApprovalProcessor - INFO - Executing action: email_send
+2026-03-04 22:37:54,952 - ApprovalProcessor - INFO - Sending email to  with subject: 
+2026-03-04 22:38:00,163 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:38:00,164 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:38:00,172 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:38:00,173 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-04 22:38:00,177 - ApprovalProcessor - INFO - Executing action: email_send
+2026-03-04 22:38:00,178 - ApprovalProcessor - INFO - Sending email to  with subject: 
+2026-03-04 22:38:01,479 - ApprovalProcessor - ERROR - Error sending email via Gmail API: <HttpError 400 when requesting https://gmail.googleapis.com/gmail/v1/users/me/messages/send?alt=json returned "Recipient address required". Details: "[{'message': 'Recipient address required', 'domain': 'global', 'reason': 'invalidArgument'}]">
+2026-03-04 22:38:01,479 - ApprovalProcessor - ERROR - Failed to send email via Email MCP
+2026-03-04 22:38:01,515 - ApprovalProcessor - ERROR - Failed to process: APPROVAL_email_Important notice from GIAIC_20260304_223554.md
+2026-03-04 22:38:05,579 - ApprovalProcessor - ERROR - Error sending email via Gmail API: <HttpError 400 when requesting https://gmail.googleapis.com/gmail/v1/users/me/messages/send?alt=json returned "Recipient address required". Details: "[{'message': 'Recipient address required', 'domain': 'global', 'reason': 'invalidArgument'}]">
+2026-03-04 22:38:05,580 - ApprovalProcessor - ERROR - Failed to send email via Email MCP
+2026-03-04 22:38:05,613 - ApprovalProcessor - ERROR - Failed to process: APPROVAL_email_Important notice from GIAIC_20260304_223554.md
+2026-03-04 22:39:02,031 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:39:02,032 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:39:02,060 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: Important notice from GIAIC
+               ^
+2026-03-04 22:39:02,085 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: Test Automation - Reply Needed
+               ^
+2026-03-04 22:39:02,106 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: Test Email Sending
+               ^
+2026-03-04 22:39:02,129 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: testing replying email
+               ^
+2026-03-04 22:39:02,130 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:39:06,278 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:39:06,278 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:39:06,283 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: Important notice from GIAIC
+               ^
+2026-03-04 22:39:06,290 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: Test Automation - Reply Needed
+               ^
+2026-03-04 22:39:06,294 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: Test Email Sending
+               ^
+2026-03-04 22:39:06,298 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: testing replying email
+               ^
+2026-03-04 22:39:06,299 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:40:02,646 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:40:02,646 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:40:02,651 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: Test Automation - Reply Needed
+               ^
+2026-03-04 22:40:02,656 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: Test Email Sending
+               ^
+2026-03-04 22:40:02,662 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: testing replying email
+               ^
+2026-03-04 22:40:02,662 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:40:02,663 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-04 22:40:02,667 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: Important notice from GIAIC
+               ^
+2026-03-04 22:40:02,668 - ApprovalProcessor - ERROR - Failed to parse: APPROVAL_email_Important notice from GIAIC_20260304_223900.md
+2026-03-04 22:40:06,649 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:40:06,649 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:40:06,655 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: Test Automation - Reply Needed
+               ^
+2026-03-04 22:40:06,659 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: Test Email Sending
+               ^
+2026-03-04 22:40:06,662 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: testing replying email
+               ^
+2026-03-04 22:40:06,662 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:40:06,663 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-04 22:40:06,665 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: Important notice from GIAIC
+               ^
+2026-03-04 22:40:06,665 - ApprovalProcessor - ERROR - Failed to parse: APPROVAL_email_Important notice from GIAIC_20260304_223900.md
+2026-03-04 22:41:03,058 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:41:03,059 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:41:03,069 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: Test Automation - Reply Needed
+               ^
+2026-03-04 22:41:03,078 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: Test Email Sending
+               ^
+2026-03-04 22:41:03,085 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: testing replying email
+               ^
+2026-03-04 22:41:03,085 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:41:03,086 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-04 22:41:03,090 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: Important notice from GIAIC
+               ^
+2026-03-04 22:41:03,090 - ApprovalProcessor - ERROR - Failed to parse: APPROVAL_email_Important notice from GIAIC_20260304_223900.md
+2026-03-04 22:41:07,089 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:41:07,090 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:41:07,097 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: Test Automation - Reply Needed
+               ^
+2026-03-04 22:41:07,105 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: Test Email Sending
+               ^
+2026-03-04 22:41:07,109 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: testing replying email
+               ^
+2026-03-04 22:41:07,109 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:41:07,110 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-04 22:41:07,112 - ApprovalProcessor - ERROR - Error parsing approval file: mapping values are not allowed here
+  in "<unicode string>", line 10, column 12:
+    subject: Re: Important notice from GIAIC
+               ^
+2026-03-04 22:41:07,112 - ApprovalProcessor - ERROR - Failed to parse: APPROVAL_email_Important notice from GIAIC_20260304_223900.md
+2026-03-04 22:42:00,290 - ApprovalProcessor - INFO - Loaded 1 processed approval IDs
+2026-03-04 22:42:00,290 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:42:00,373 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:42:00,374 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-04 22:42:00,375 - ApprovalProcessor - INFO - Executing action: email_send
+2026-03-04 22:42:00,376 - ApprovalProcessor - INFO - Sending email to mygamingchanal786@gmail.com with subject: Re: Important notice from GIAIC
+2026-03-04 22:42:04,685 - ApprovalProcessor - INFO - Email sent successfully. Message ID: 19cb9f147ac5849e
+2026-03-04 22:42:04,686 - ApprovalProcessor - INFO - Email sent successfully to mygamingchanal786@gmail.com
+2026-03-04 22:42:04,771 - ApprovalProcessor - INFO - Processed and archived: APPROVAL_email_Important notice from GIAIC_20260304_224142.md
+2026-03-04 22:42:07,696 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:42:07,697 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:42:07,707 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:43:05,478 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:43:05,479 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:43:05,490 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:43:08,148 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:43:08,149 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:43:08,162 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:44:05,831 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:44:05,831 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:44:05,839 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:44:08,582 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:44:08,582 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:44:08,589 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:45:06,313 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:45:06,313 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:45:06,320 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:45:09,178 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:45:09,178 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:45:09,186 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:46:07,011 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:46:07,012 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:46:07,024 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:46:09,507 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:46:09,508 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:46:09,517 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:47:09,909 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:47:09,910 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:47:09,918 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:48:10,312 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:48:10,313 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:48:10,322 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:49:10,836 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:49:10,837 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:49:10,849 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:50:11,569 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:50:11,571 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:50:11,600 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:51:11,828 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:51:11,828 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:51:11,832 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:52:12,028 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:52:12,028 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:52:12,031 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:53:12,204 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:53:12,204 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:53:12,208 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:54:12,356 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:54:12,356 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:54:12,359 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:55:12,543 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:55:12,543 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:55:12,546 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:56:13,402 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:56:13,402 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:56:13,410 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:57:13,596 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:57:13,596 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:57:13,599 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:58:13,779 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:58:13,779 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:58:13,782 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 22:59:14,636 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 22:59:14,637 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 22:59:14,674 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 23:00:14,945 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 23:00:14,946 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:00:14,950 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 23:01:15,121 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 23:01:15,121 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:01:15,124 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 23:02:15,875 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 23:02:15,875 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:02:15,880 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 23:03:16,066 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 23:03:16,066 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:03:16,069 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 23:04:16,244 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 23:04:16,244 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:04:16,247 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 23:05:16,435 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 23:05:16,435 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:05:16,438 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 23:06:16,884 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 23:06:16,885 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:06:16,891 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 23:07:17,049 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 23:07:17,050 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:07:17,053 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 23:08:17,207 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 23:08:17,208 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:08:17,211 - ApprovalProcessor - INFO - Found 3 pending approvals
+2026-03-04 23:09:17,757 - ApprovalProcessor - INFO - Loaded 2 processed approval IDs
+2026-03-04 23:09:17,760 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:09:17,779 - ApprovalProcessor - INFO - Found 3 rejected files to archive
+2026-03-04 23:09:17,871 - ApprovalProcessor - INFO - Archived rejection: APPROVAL_email_Test Automation - Reply Needed_20260304_224142.md
+2026-03-04 23:09:17,949 - ApprovalProcessor - INFO - Archived rejection: APPROVAL_email_Test Email Sending_20260304_224142.md
+2026-03-04 23:09:18,059 - ApprovalProcessor - INFO - Archived rejection: APPROVAL_email_testing replying email_20260304_224142.md
+2026-03-04 23:10:18,422 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:10:18,422 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:11:18,570 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:11:18,570 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:12:18,882 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:12:18,883 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:13:19,057 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:13:19,057 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:14:19,275 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:14:19,276 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:15:19,446 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:15:19,446 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:16:19,641 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:16:19,641 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:17:19,933 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:17:19,933 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:18:20,718 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:18:20,721 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:19:20,982 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:19:20,982 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:19:23,622 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:19:23,623 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:20:21,157 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:20:21,157 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:20:24,442 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:20:24,443 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:21:21,580 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:21:21,580 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:21:24,669 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:21:24,669 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:22:21,748 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:22:21,748 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:22:24,863 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:22:24,863 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:23:21,913 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:23:21,913 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:24:22,082 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:24:22,082 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:25:22,869 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:25:22,869 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:26:23,125 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:26:23,126 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:27:23,324 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:27:23,325 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:27:49,126 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:27:49,126 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:28:23,479 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:28:23,479 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:28:49,325 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:28:49,325 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:29:23,633 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:29:23,634 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:29:49,484 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:29:49,484 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:30:23,805 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:30:23,805 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:30:49,701 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:30:49,703 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:44:32,535 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:44:32,539 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:44:34,372 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:44:34,373 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:45:33,009 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:45:33,010 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:45:34,575 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:45:34,575 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:46:33,506 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:46:33,508 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:46:34,783 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:46:34,783 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:47:33,725 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:47:33,725 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:47:34,945 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:47:34,945 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:48:33,887 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:48:33,887 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:48:35,093 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:48:35,093 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:49:34,058 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:49:34,058 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:49:35,692 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:49:35,693 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:50:34,228 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:50:34,228 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:50:35,931 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:50:35,931 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:51:34,383 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:51:34,383 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:51:36,085 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:51:36,085 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:52:34,578 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:52:34,578 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:52:36,754 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:52:36,755 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:53:34,750 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:53:34,750 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:53:36,929 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:53:36,929 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:54:34,958 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:54:34,958 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:54:37,087 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:54:37,087 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:55:35,123 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:55:35,123 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:55:35,138 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-04 23:55:37,241 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:55:37,241 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:55:37,243 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-04 23:56:35,310 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:56:35,310 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:56:35,312 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-04 23:56:38,357 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:56:38,357 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:56:38,362 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-04 23:57:35,470 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:57:35,471 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:57:35,474 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-04 23:57:38,992 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:57:38,993 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:57:38,997 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-04 23:58:35,693 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:58:35,693 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:58:35,696 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-04 23:58:39,263 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:58:39,263 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:58:39,266 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-04 23:59:35,838 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:59:35,838 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:59:35,840 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-04 23:59:39,418 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-04 23:59:39,418 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-04 23:59:39,420 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-05 00:00:36,393 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-05 00:00:36,393 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:00:36,396 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-05 00:00:39,566 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-05 00:00:39,567 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:00:39,568 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-05 00:01:36,570 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-05 00:01:36,570 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:01:36,571 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-05 00:01:40,015 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-05 00:01:40,016 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:01:40,018 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-05 00:02:36,728 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-05 00:02:36,728 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:02:36,729 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-05 00:02:40,180 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-05 00:02:40,180 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:02:40,182 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-05 00:03:37,009 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-05 00:03:37,009 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:03:37,010 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-05 00:03:40,345 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-05 00:03:40,345 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:03:40,347 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-05 00:04:37,203 - ApprovalProcessor - INFO - Loaded 5 processed approval IDs
+2026-03-05 00:04:37,203 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:04:37,204 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 00:04:37,205 - ApprovalProcessor - INFO - Executing action: email_send
+2026-03-05 00:04:37,205 - ApprovalProcessor - INFO - Sending email to mygamingchanal786@gmail.com with subject: Re: Please send me over class timing
+2026-03-05 00:04:39,277 - ApprovalProcessor - INFO - Email sent successfully. Message ID: 19cba3ce1e38fa52
+2026-03-05 00:04:39,278 - ApprovalProcessor - INFO - Email sent successfully to mygamingchanal786@gmail.com
+2026-03-05 00:04:39,285 - ApprovalProcessor - INFO - Processed and archived: APPROVAL_email_Please send me over class timi_20260304_235512.md
+2026-03-05 00:04:40,534 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:04:40,535 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:05:39,593 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:05:39,593 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:05:40,707 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:05:40,707 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:06:39,765 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:06:39,765 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:06:40,878 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:06:40,878 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:07:40,008 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:07:40,009 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:07:41,044 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:07:41,045 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:08:40,190 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:08:40,190 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:08:41,210 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:08:41,210 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:09:40,993 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:09:40,994 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:09:46,807 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:09:46,807 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:10:41,152 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:10:41,152 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:10:46,983 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:10:46,984 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:11:41,647 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:11:41,648 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:11:47,913 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:11:47,914 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:12:41,819 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:12:41,819 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:12:48,584 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:12:48,584 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:13:42,056 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:13:42,056 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:13:49,257 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:13:49,258 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:14:42,215 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:14:42,215 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:14:49,469 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:14:49,469 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:15:42,384 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:15:42,384 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:15:49,626 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:15:49,627 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:16:42,523 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:16:42,523 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:16:49,795 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:16:49,796 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:17:42,677 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:17:42,677 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:17:49,989 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:17:49,989 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:18:42,833 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:18:42,833 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:18:50,152 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:18:50,153 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:19:43,003 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:19:43,003 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:19:50,321 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:19:50,321 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:20:43,175 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:20:43,175 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:20:43,248 - ApprovalProcessor - INFO - Found 5 pending approvals
+2026-03-05 00:20:50,485 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:20:50,486 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:20:50,490 - ApprovalProcessor - INFO - Found 5 pending approvals
+2026-03-05 00:21:43,422 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:21:43,422 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:21:43,427 - ApprovalProcessor - INFO - Found 5 pending approvals
+2026-03-05 00:21:50,647 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:21:50,647 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:21:50,652 - ApprovalProcessor - INFO - Found 5 pending approvals
+2026-03-05 00:22:43,592 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:22:43,592 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:22:43,597 - ApprovalProcessor - INFO - Found 5 pending approvals
+2026-03-05 00:22:50,803 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:22:50,804 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:22:50,809 - ApprovalProcessor - INFO - Found 5 pending approvals
+2026-03-05 00:23:43,764 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:23:43,764 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:23:51,232 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:23:51,232 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:24:44,339 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:24:44,340 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:24:44,464 - ApprovalProcessor - INFO - Found 5 pending approvals
+2026-03-05 00:24:51,668 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:24:51,669 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:24:51,680 - ApprovalProcessor - INFO - Found 5 pending approvals
+2026-03-05 00:25:44,812 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:25:44,812 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:25:44,963 - ApprovalProcessor - INFO - Found 5 pending approvals
+2026-03-05 00:25:52,013 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:25:52,014 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:25:52,025 - ApprovalProcessor - INFO - Found 5 pending approvals
+2026-03-05 00:26:45,417 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:26:45,418 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:26:45,622 - ApprovalProcessor - INFO - Found 5 pending approvals
+2026-03-05 00:26:52,466 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:26:52,467 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:26:52,485 - ApprovalProcessor - INFO - Found 5 pending approvals
+2026-03-05 00:27:45,967 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:27:45,968 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:27:45,977 - ApprovalProcessor - INFO - Found 5 pending approvals
+2026-03-05 00:27:52,834 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:27:52,834 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:28:46,465 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:28:46,466 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:28:46,634 - ApprovalProcessor - INFO - Found 5 pending approvals
+2026-03-05 00:28:53,119 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:28:53,119 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:28:53,130 - ApprovalProcessor - INFO - Found 5 pending approvals
+2026-03-05 00:29:46,972 - ApprovalProcessor - INFO - Loaded 6 processed approval IDs
+2026-03-05 00:29:46,972 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:29:47,072 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:29:47,073 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 00:29:47,075 - ApprovalProcessor - INFO - Executing action: email_send
+2026-03-05 00:29:47,076 - ApprovalProcessor - INFO - Extracted body from Reply Draft section
+2026-03-05 00:29:47,076 - ApprovalProcessor - INFO - Sending email to mygamingchanal786@gmail.com with subject: Re: Please send me over class timing
+2026-03-05 00:29:47,076 - ApprovalProcessor - INFO - Email body preview: --
+Subject: Re: Please send me over class timing
+
+Hi Shaher,
+
+Thank you for your email. Here are the...
+2026-03-05 00:29:51,367 - ApprovalProcessor - INFO - Email sent successfully. Message ID: 19cba53f2c60d8de
+2026-03-05 00:29:51,368 - ApprovalProcessor - INFO - Email sent successfully to mygamingchanal786@gmail.com
+2026-03-05 00:29:51,399 - ApprovalProcessor - INFO - Processed and archived: APPROVAL_email_Please send me over class timi_20260305_002911.md
+2026-03-05 00:29:53,591 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:29:53,592 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:29:53,608 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:30:51,816 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:30:51,816 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:30:51,824 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:30:53,952 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:30:53,952 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:30:53,963 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:31:52,363 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:31:52,364 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:31:52,379 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:31:54,385 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:31:54,386 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:31:54,396 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:32:52,706 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:32:52,706 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:32:52,716 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:32:54,728 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:32:54,728 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:32:54,736 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:33:53,057 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:33:53,057 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:33:53,065 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:33:55,080 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:33:55,081 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:33:55,090 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:34:53,470 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:34:53,470 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:34:53,479 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:34:55,449 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:34:55,449 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:34:55,459 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:35:53,756 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:35:53,756 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:35:53,765 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:35:55,835 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:35:55,836 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:35:55,844 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:36:54,197 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:36:54,198 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:36:54,210 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:36:56,155 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:36:56,155 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:36:56,164 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:37:54,476 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:37:54,476 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:37:54,486 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:37:56,461 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:37:56,462 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:37:56,472 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:38:54,844 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:38:54,844 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:38:54,855 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:38:56,760 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:38:56,761 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:38:56,769 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:39:55,324 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:39:55,325 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:39:55,341 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:39:57,079 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:39:57,080 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:39:57,089 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:40:56,074 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:40:56,075 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:40:56,096 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:40:57,801 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:40:57,802 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:40:57,821 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:41:56,612 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:41:56,612 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:41:56,622 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:41:58,396 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:41:58,397 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:41:58,409 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:42:57,000 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:42:57,001 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:42:57,011 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:42:58,795 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:42:58,796 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:42:58,806 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:43:57,369 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:43:57,369 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:43:57,379 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:43:59,222 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:43:59,223 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:43:59,230 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:44:57,918 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:44:57,919 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:44:57,940 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:44:59,653 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:44:59,654 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:44:59,665 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:45:58,609 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:45:58,610 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:45:58,629 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:46:00,184 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:46:00,185 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:46:00,193 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:46:59,105 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:46:59,170 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:46:59,180 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:47:00,586 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:47:00,586 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:47:00,596 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:47:59,774 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:47:59,775 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:47:59,792 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:48:00,881 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:48:00,882 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:48:00,891 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:49:00,070 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:49:00,070 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:49:00,079 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:49:01,167 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:49:01,168 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:49:01,176 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:50:00,489 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:50:00,489 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:50:00,497 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:50:01,493 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:50:01,494 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:50:01,504 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:52:44,814 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:52:44,816 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:52:44,830 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:53:45,340 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:53:45,340 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:53:45,350 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:54:45,860 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:54:45,861 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:54:45,869 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:55:46,460 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:55:46,461 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:55:46,480 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:56:47,243 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:56:47,244 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:56:47,266 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:57:47,851 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:57:47,852 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:57:47,860 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:58:48,335 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:58:48,336 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:58:48,348 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 00:59:48,859 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 00:59:48,860 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 00:59:48,868 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 01:00:49,373 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 01:00:49,373 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 01:00:49,383 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 01:01:54,361 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 01:01:54,362 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 01:01:54,375 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 01:02:54,889 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 01:02:54,889 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 01:02:54,901 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 01:03:55,355 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 01:03:55,355 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 01:03:55,364 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 01:04:55,784 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 01:04:55,784 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 01:04:55,794 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 01:05:56,433 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 01:05:56,434 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 01:05:56,456 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 01:05:56,457 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 01:05:56,460 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 01:05:56,461 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 01:05:56,461 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 01:06:57,006 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 01:06:57,006 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 01:06:57,017 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 01:06:57,018 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 01:06:57,020 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 01:06:57,020 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 01:06:57,020 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:10:14,003 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:10:14,005 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:10:14,163 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:10:14,165 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:10:14,184 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:10:14,184 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:10:14,184 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:11:15,063 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:11:15,065 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:11:15,099 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:11:15,101 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:11:15,107 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:11:15,108 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:11:15,108 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:12:15,452 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:12:15,452 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:12:15,470 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:12:15,471 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:12:15,473 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:12:15,473 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:12:15,473 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:13:15,830 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:13:15,831 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:13:15,841 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:13:15,842 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:13:15,844 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:13:15,844 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:13:15,844 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:14:16,287 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:14:16,288 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:14:16,301 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:14:16,302 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:14:16,304 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:14:16,305 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:14:16,305 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:15:16,720 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:15:16,721 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:15:16,735 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:15:16,737 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:15:16,740 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:15:16,740 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:15:16,740 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:16:17,135 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:16:17,136 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:16:17,146 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:16:17,147 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:16:17,150 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:16:17,150 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:16:17,150 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:17:17,693 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:17:17,694 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:17:17,707 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:17:17,708 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:17:17,710 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:17:17,710 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:17:17,710 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:18:18,149 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:18:18,150 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:18:18,159 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:18:18,159 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:18:18,161 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:18:18,161 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:18:18,161 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:19:18,553 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:19:18,554 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:19:18,567 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:19:18,568 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:19:18,570 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:19:18,571 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:19:18,571 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:20:19,189 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:20:19,190 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:20:19,202 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:20:19,203 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:20:19,208 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:20:19,208 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:20:19,208 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:21:19,879 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:21:19,880 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:21:19,901 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:21:19,903 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:21:19,907 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:21:19,907 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:21:19,907 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:22:20,633 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:22:20,634 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:22:20,660 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:22:20,662 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:22:20,667 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:22:20,668 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:22:20,670 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:23:21,247 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:23:21,248 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:23:21,258 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:23:21,258 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:23:21,260 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:23:21,261 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:23:21,261 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:24:21,719 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:24:21,719 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:24:21,730 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:24:21,731 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:24:21,733 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:24:21,734 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:24:21,734 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:25:22,296 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:25:22,297 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:25:22,315 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:25:22,317 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:25:22,321 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:25:22,322 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:25:22,323 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:26:22,723 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:26:22,724 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:26:22,734 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:26:22,735 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:26:22,737 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:26:22,737 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:26:22,737 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:27:22,933 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:27:22,933 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:27:22,937 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:27:22,938 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:27:22,938 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:27:22,938 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:27:22,938 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:28:23,422 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:28:23,422 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:28:23,428 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:28:23,429 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:28:23,430 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:28:23,430 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:28:23,430 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:29:23,624 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:29:23,625 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:29:23,629 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:29:23,629 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:29:23,630 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:29:23,630 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:29:23,630 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:30:23,821 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:30:23,821 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:30:23,826 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:30:23,826 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:30:23,828 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:30:23,828 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:30:23,828 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:31:23,989 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:31:23,990 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:31:23,994 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:31:23,994 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:31:23,994 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:31:23,995 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:31:23,995 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:32:24,159 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:32:24,159 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:32:24,163 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:32:24,163 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:32:24,164 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:32:24,164 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:32:24,164 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:33:24,899 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:33:24,900 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:33:24,953 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:33:24,956 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:33:24,969 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:33:24,971 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:33:24,972 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:34:25,258 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:34:25,258 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:34:25,261 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:34:25,262 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:34:25,263 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:34:25,263 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:34:25,263 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:35:25,438 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:35:25,438 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:35:25,443 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:35:25,444 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:35:25,444 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:35:25,445 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:35:25,445 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:36:25,986 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:36:25,988 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:36:26,032 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:36:26,035 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:36:26,043 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:36:26,043 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:36:26,044 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:37:26,394 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:37:26,394 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:37:26,403 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:37:26,403 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:37:26,404 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:37:26,405 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:37:26,405 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:38:26,604 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:38:26,604 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:38:26,609 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:38:26,609 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:38:26,610 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:38:26,610 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:38:26,610 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:39:26,801 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:39:26,802 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:39:26,806 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:39:26,806 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:39:26,807 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:39:26,807 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:39:26,807 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:40:27,024 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:40:27,024 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:40:27,031 - ApprovalProcessor - INFO - Found 4 pending approvals
+2026-03-05 21:40:27,031 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:40:27,033 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:40:27,033 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:40:27,033 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:41:28,383 - ApprovalProcessor - INFO - Loaded 7 processed approval IDs
+2026-03-05 21:41:28,383 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:41:28,385 - ApprovalProcessor - INFO - Found 5 approved files to process
+2026-03-05 21:41:28,388 - ApprovalProcessor - INFO - Executing action: email_send
+2026-03-05 21:41:28,388 - ApprovalProcessor - INFO - Extracted body from Reply Draft section
+2026-03-05 21:41:28,389 - ApprovalProcessor - INFO - Sending email to mygamingchanal786@gmail.com with subject: Re: Important notice from GIAIC
+2026-03-05 21:41:28,389 - ApprovalProcessor - INFO - Email body preview: --
+Subject: Re: Important notice from GIAIC
+
+Dear Sir/Madam,
+
+Thank you for informing us about the s...
+2026-03-05 21:41:33,248 - ApprovalProcessor - INFO - Email sent successfully. Message ID: 19cbee037530d682
+2026-03-05 21:41:33,248 - ApprovalProcessor - INFO - Email sent successfully to mygamingchanal786@gmail.com
+2026-03-05 21:41:33,315 - ApprovalProcessor - INFO - Processed and archived: APPROVAL_email_Important notice from GIAIC_20260305_002911.md
+2026-03-05 21:41:33,317 - ApprovalProcessor - INFO - Executing action: email_send
+2026-03-05 21:41:33,317 - ApprovalProcessor - INFO - Extracted body from Reply Draft section
+2026-03-05 21:41:33,317 - ApprovalProcessor - INFO - Sending email to sc3078745@gmail.com with subject: Re: Test Automation - Reply Needed
+2026-03-05 21:41:33,318 - ApprovalProcessor - INFO - Email body preview: --
+Dear Sender,
+
+Thank you for your email. I confirm receipt of this test message.
+
+Best regards,
+Su...
+2026-03-05 21:41:34,762 - ApprovalProcessor - INFO - Email sent successfully. Message ID: 19cbee03c370d31f
+2026-03-05 21:41:34,762 - ApprovalProcessor - INFO - Email sent successfully to sc3078745@gmail.com
+2026-03-05 21:41:34,796 - ApprovalProcessor - INFO - Processed and archived: APPROVAL_email_Test Automation - Reply Needed_20260305_002911.md
+2026-03-05 21:41:34,797 - ApprovalProcessor - INFO - Executing action: email_send
+2026-03-05 21:41:34,798 - ApprovalProcessor - INFO - Extracted body from Reply Draft section
+2026-03-05 21:41:34,798 - ApprovalProcessor - INFO - Sending email to sc3078745@gmail.com with subject: Re: Test Email Sending
+2026-03-05 21:41:34,798 - ApprovalProcessor - INFO - Email body preview: --
+Dear Sender,
+Thank you for your email. I confirm receipt of this test message.
+
+Best regards,
+Suh...
+2026-03-05 21:41:36,056 - ApprovalProcessor - INFO - Email sent successfully. Message ID: 19cbee041a88968a
+2026-03-05 21:41:36,056 - ApprovalProcessor - INFO - Email sent successfully to sc3078745@gmail.com
+2026-03-05 21:41:36,071 - ApprovalProcessor - INFO - Processed and archived: APPROVAL_email_Test Email Sending_20260305_002911.md
+2026-03-05 21:41:36,072 - ApprovalProcessor - INFO - Executing action: email_send
+2026-03-05 21:41:36,072 - ApprovalProcessor - INFO - Extracted body from Reply Draft section
+2026-03-05 21:41:36,073 - ApprovalProcessor - INFO - Sending email to sc3078745@gmail.com with subject: Re: testing replying email
+2026-03-05 21:41:36,073 - ApprovalProcessor - INFO - Email body preview: --
+Dear Sender,
+Thank you for your email. I confirm receipt.
+Best regards,
+Suhail Khan
+---...
+2026-03-05 21:41:37,472 - ApprovalProcessor - INFO - Email sent successfully. Message ID: 19cbee0468ddc607
+2026-03-05 21:41:37,477 - ApprovalProcessor - INFO - Email sent successfully to sc3078745@gmail.com
+2026-03-05 21:41:37,889 - ApprovalProcessor - INFO - Processed and archived: APPROVAL_email_testing replying email_20260305_002911.md
+2026-03-05 21:41:37,893 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:41:37,893 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:41:37,894 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:42:28,489 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 21:42:28,490 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:42:28,490 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:42:28,491 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:42:28,491 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:42:28,491 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:43:28,830 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 21:43:28,830 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:43:28,832 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:43:28,835 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:43:28,835 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:43:28,835 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:44:29,612 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 21:44:29,615 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:44:29,623 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:44:29,637 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:44:29,638 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:44:29,639 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:45:29,953 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 21:45:29,953 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:45:29,954 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:45:29,955 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:45:29,955 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:45:29,955 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:46:30,292 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 21:46:30,294 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:46:30,300 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:46:30,312 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:46:30,314 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:46:30,314 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:47:30,598 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 21:47:30,598 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:47:30,598 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:47:30,599 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:47:30,600 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:47:30,600 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:48:30,787 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 21:48:30,787 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:48:30,788 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:48:30,789 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:48:30,789 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:48:30,789 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:49:20,499 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 21:49:20,500 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:49:20,500 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:49:20,502 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:49:20,502 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:49:20,502 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:50:20,693 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 21:50:20,693 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:50:20,694 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:50:20,695 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:50:20,695 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:50:20,696 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:51:20,910 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 21:51:20,910 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:51:20,911 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:51:20,912 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:51:20,912 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:51:20,912 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:52:21,758 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 21:52:21,759 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:52:21,761 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:52:21,767 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:52:21,767 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:52:21,768 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:53:22,146 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 21:53:22,146 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:53:22,147 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:53:22,148 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:53:22,148 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:53:22,148 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:54:22,330 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 21:54:22,331 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:54:22,331 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:54:22,332 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:54:22,332 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:54:22,332 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:55:22,496 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 21:55:22,497 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:55:22,497 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:55:22,499 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:55:22,499 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:55:22,499 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:56:22,778 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 21:56:22,779 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:56:22,780 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:56:22,782 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:56:22,783 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:56:22,783 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:57:23,332 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 21:57:23,332 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:57:23,334 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:57:23,338 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:57:23,338 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:57:23,339 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:57:35,833 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 21:57:35,834 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:57:35,836 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:57:35,838 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:57:35,838 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:57:35,838 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:58:36,384 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 21:58:36,384 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:58:36,387 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:58:36,391 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:58:36,391 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:58:36,391 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 21:59:36,901 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 21:59:36,902 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 21:59:36,903 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 21:59:36,906 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 21:59:36,906 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 21:59:36,907 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:00:37,384 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 22:00:37,385 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:00:37,386 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:00:37,390 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:00:37,390 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:00:37,390 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:01:37,867 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 22:01:37,868 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:01:37,869 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:01:37,872 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:01:37,872 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:01:37,872 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:02:38,483 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 22:02:38,483 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:02:38,485 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:02:38,488 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:02:38,489 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:02:38,489 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:04:55,277 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 22:04:55,278 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:04:55,279 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:04:55,281 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:04:55,281 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:04:55,282 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:07:53,711 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 22:07:53,712 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:07:53,713 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:07:53,715 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:07:53,716 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:07:53,716 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:08:54,156 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 22:08:54,157 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:08:54,158 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:08:54,172 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:08:54,172 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:08:54,172 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:09:54,657 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 22:09:54,658 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:09:54,659 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:09:54,662 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:09:54,662 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:09:54,662 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:10:55,052 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 22:10:55,053 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:10:55,054 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:10:55,056 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:10:55,056 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:10:55,056 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:11:55,577 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 22:11:55,578 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:11:55,579 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:11:55,582 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:11:55,582 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:11:55,582 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:12:55,924 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 22:12:55,924 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:12:55,926 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:12:55,930 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:12:55,930 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:12:55,930 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:13:56,260 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 22:13:56,260 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:13:56,299 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-05 22:13:56,300 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:13:56,302 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:13:56,302 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:13:56,302 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:14:56,740 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 22:14:56,740 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:14:56,745 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-05 22:14:56,746 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:14:56,749 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:14:56,750 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:14:56,750 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:15:57,236 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 22:15:57,236 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:15:57,241 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-05 22:15:57,242 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:15:57,245 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:15:57,245 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:15:57,245 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:16:57,597 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 22:16:57,597 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:16:57,600 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-05 22:16:57,601 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:16:57,603 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:16:57,603 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:16:57,603 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:17:58,010 - ApprovalProcessor - INFO - Loaded 11 processed approval IDs
+2026-03-05 22:17:58,011 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:17:58,012 - ApprovalProcessor - INFO - Found 2 approved files to process
+2026-03-05 22:17:58,014 - ApprovalProcessor - INFO - Executing action: email_send
+2026-03-05 22:17:58,014 - ApprovalProcessor - INFO - Extracted body from Reply Draft section
+2026-03-05 22:17:58,014 - ApprovalProcessor - INFO - Sending email to mygamingchanal786@gmail.com with subject: Re: hi suhail
+2026-03-05 22:17:58,014 - ApprovalProcessor - INFO - Email body preview: --
+[AI will draft the reply based on user instructions]
+---...
+2026-03-05 22:18:00,975 - ApprovalProcessor - INFO - Email sent successfully. Message ID: 19cbf01990e670f5
+2026-03-05 22:18:00,976 - ApprovalProcessor - INFO - Email sent successfully to mygamingchanal786@gmail.com
+2026-03-05 22:18:01,037 - ApprovalProcessor - INFO - Processed and archived: APPROVAL_email_hi suhail_20260305_221337.md
+2026-03-05 22:18:01,041 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:18:01,042 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:18:01,042 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:19:01,682 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:19:01,682 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:19:01,684 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:19:01,686 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:19:01,686 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:19:01,686 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:20:02,023 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:20:02,024 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:20:02,025 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:20:02,027 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:20:02,028 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:20:02,028 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:33:58,333 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:33:58,333 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:33:58,336 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:33:58,341 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:33:58,342 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:33:58,343 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:34:58,717 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:34:58,718 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:34:58,719 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:34:58,722 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:34:58,723 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:34:58,723 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:35:41,273 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:35:41,273 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:35:41,274 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:35:41,277 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:35:41,277 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:35:41,277 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:36:41,745 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:36:41,745 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:36:41,747 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:36:41,749 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:36:41,749 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:36:41,749 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:37:42,288 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:37:42,289 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:37:42,291 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:37:42,295 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:37:42,296 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:37:42,297 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:38:42,659 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:38:42,660 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:38:42,661 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:38:42,664 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:38:42,664 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:38:42,664 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:39:43,176 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:39:43,177 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:39:43,179 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:39:43,183 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:39:43,183 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:39:43,183 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:40:09,006 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:40:09,007 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:40:09,009 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:40:09,013 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:40:09,013 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:40:09,014 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:40:43,619 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:40:43,620 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:40:43,621 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:40:43,623 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:40:43,623 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:40:43,623 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:41:09,355 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:41:09,356 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:41:09,357 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:41:09,360 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:41:09,361 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:41:09,361 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:41:44,019 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:41:44,020 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:41:44,022 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:41:44,025 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:41:44,026 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:41:44,026 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:42:09,777 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:42:09,778 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:42:09,779 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:42:09,782 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:42:09,782 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:42:09,782 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:42:44,470 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:42:44,471 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:42:44,472 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:42:44,474 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:42:44,475 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:42:44,475 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:43:10,200 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:43:10,201 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:43:10,202 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:43:10,205 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:43:10,205 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:43:10,206 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:43:44,895 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:43:44,896 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:43:44,898 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:43:44,903 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:43:44,903 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:43:44,904 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:44:10,785 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:44:10,785 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:44:10,786 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:44:10,788 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:44:10,789 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:44:10,789 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:44:45,616 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:44:45,617 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:44:45,620 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:44:45,626 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:44:45,628 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:44:45,628 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:45:11,181 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:45:11,181 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:45:11,183 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:45:11,185 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:45:11,185 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:45:11,185 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:45:46,111 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:45:46,113 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:45:46,116 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:45:46,119 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:45:46,120 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:45:46,120 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:46:11,734 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:46:11,735 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:46:11,738 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:46:11,743 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:46:11,744 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:46:11,744 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:46:46,472 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:46:46,472 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:46:46,474 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:46:46,476 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:46:46,477 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:46:46,477 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:47:12,166 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:47:12,166 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:47:12,167 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:47:12,169 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:47:12,170 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:47:12,170 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:47:47,783 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:47:47,785 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:47:47,795 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:47:47,800 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:47:47,800 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:47:47,801 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:48:12,802 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:48:12,807 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:48:12,808 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:48:12,817 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:48:12,817 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:48:12,817 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:48:48,311 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:48:48,311 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:48:48,313 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:48:48,315 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:48:48,316 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:48:48,316 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:49:13,316 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:49:13,317 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:49:13,319 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:49:13,322 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:49:13,322 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:49:13,323 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:49:48,779 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:49:48,780 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:49:48,782 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:49:48,784 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:49:48,784 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:49:48,785 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:50:13,668 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:50:13,668 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:50:13,669 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:50:13,674 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:50:13,674 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:50:13,674 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:50:49,212 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:50:49,213 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:50:49,214 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:50:49,217 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:50:49,217 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:50:49,217 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:51:14,264 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:51:14,266 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:51:14,270 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:51:14,277 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:51:14,278 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:51:14,278 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:51:49,674 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:51:49,674 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:51:49,676 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:51:49,678 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:51:49,678 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:51:49,679 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:52:14,906 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:52:14,907 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:52:14,909 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:52:14,911 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:52:14,911 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:52:14,912 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:52:50,055 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:52:50,055 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:52:50,056 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:52:50,058 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:52:50,058 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:52:50,058 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:53:15,303 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:53:15,303 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:53:15,305 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:53:15,307 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:53:15,307 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:53:15,307 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:53:50,628 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:53:50,629 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:53:50,631 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:53:50,634 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:53:50,634 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:53:50,635 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:54:15,951 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:54:15,952 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:54:15,954 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:54:15,958 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:54:15,959 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:54:15,959 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:54:50,992 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:54:50,993 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:54:50,995 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:54:50,998 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:54:50,998 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:54:50,998 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:55:16,665 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:55:16,665 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:55:16,668 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:55:16,672 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:55:16,672 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:55:16,673 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:55:51,521 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:55:51,523 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:55:51,525 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:55:51,528 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:55:51,528 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:55:51,528 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:56:17,242 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:56:17,243 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:56:17,288 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-05 22:56:17,289 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:56:17,292 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:56:17,292 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:56:17,292 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:56:52,178 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:56:52,179 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:56:52,188 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-05 22:56:52,191 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:56:52,195 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:56:52,196 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:56:52,196 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:57:17,601 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:57:17,601 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:57:17,605 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-05 22:57:17,606 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:57:17,608 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:57:17,608 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:57:17,608 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:57:52,617 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:57:52,618 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:57:52,620 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-05 22:57:52,621 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:57:52,623 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:57:52,623 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:57:52,623 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:58:18,228 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:58:18,229 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:58:18,236 - ApprovalProcessor - INFO - Found 1 pending approvals
+2026-03-05 22:58:18,238 - ApprovalProcessor - INFO - Found 1 approved files to process
+2026-03-05 22:58:18,242 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:58:18,243 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:58:18,243 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:58:52,967 - ApprovalProcessor - INFO - Loaded 12 processed approval IDs
+2026-03-05 22:58:52,967 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:58:52,969 - ApprovalProcessor - INFO - Found 2 approved files to process
+2026-03-05 22:58:52,973 - ApprovalProcessor - INFO - Executing action: email_send
+2026-03-05 22:58:52,973 - ApprovalProcessor - INFO - Extracted body from Reply Draft section
+2026-03-05 22:58:52,974 - ApprovalProcessor - INFO - Sending email to mygamingchanal786@gmail.com with subject: Re: Gmail reply testing
+2026-03-05 22:58:52,974 - ApprovalProcessor - INFO - Email body preview: --
+send a reply and say the gmail replying is working
+---...
+2026-03-05 22:58:56,640 - ApprovalProcessor - INFO - Email sent successfully. Message ID: 19cbf27133109902
+2026-03-05 22:58:56,640 - ApprovalProcessor - INFO - Email sent successfully to mygamingchanal786@gmail.com
+2026-03-05 22:58:56,689 - ApprovalProcessor - INFO - Processed and archived: APPROVAL_email_Gmail reply testing_20260305_225607.md
+2026-03-05 22:58:56,694 - ApprovalProcessor - INFO - Executing action: unknown
+2026-03-05 22:58:56,694 - ApprovalProcessor - WARNING - Unknown action type: unknown
+2026-03-05 22:58:56,695 - ApprovalProcessor - ERROR - Failed to process: EMAIL_19cba6a08bcadd23.md
+2026-03-05 22:59:19,007 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 22:59:19,008 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 22:59:57,431 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 22:59:57,432 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:00:19,370 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:00:19,371 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:00:57,857 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:00:57,857 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:01:19,958 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:01:19,958 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:01:58,316 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:01:58,317 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:02:20,323 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:02:20,324 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:02:58,684 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:02:58,685 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:03:20,776 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:03:20,778 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:03:59,054 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:03:59,055 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:04:21,245 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:04:21,246 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:04:59,520 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:04:59,521 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:05:21,649 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:05:21,649 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:05:51,131 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:05:51,177 - ApprovalProcessor - INFO - All tests passed
+2026-03-05 23:05:59,826 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:05:59,826 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:06:22,310 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:06:22,312 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:07:00,232 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:07:00,233 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:07:22,752 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:07:22,752 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:08:00,607 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:08:00,607 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:08:23,317 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:08:23,318 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:09:01,125 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:09:01,125 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:09:23,814 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:09:23,815 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:10:01,552 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:10:01,553 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:10:24,180 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:10:24,181 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:11:01,824 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:11:01,825 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:11:24,518 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:11:24,519 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:12:02,222 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:12:02,223 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:12:24,921 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:12:24,922 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:13:02,637 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:13:02,638 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:13:25,323 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:13:25,324 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:14:02,985 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:14:02,985 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:14:25,659 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:14:25,659 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:15:03,330 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:15:03,331 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:15:25,966 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:15:25,967 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:16:03,718 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:16:03,718 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:16:26,497 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:16:26,497 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:17:04,274 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:17:04,275 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:17:27,132 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:17:27,133 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:18:04,712 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:18:04,712 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:18:27,527 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:18:27,527 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:19:05,417 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:19:05,418 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:19:27,938 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:19:27,938 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:20:05,893 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:20:05,893 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:20:28,236 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:20:28,237 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:21:06,394 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:21:06,394 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:21:28,525 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:21:28,525 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:22:06,985 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:22:06,986 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:22:28,874 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:22:28,875 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:23:07,404 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:23:07,405 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:23:29,315 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:23:29,316 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:24:07,764 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:24:07,764 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:24:29,677 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:24:29,677 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:25:08,255 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:25:08,256 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:25:30,173 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:25:30,174 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:26:08,653 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:26:08,654 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:26:30,660 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:26:30,660 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:27:08,963 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:27:08,964 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:27:30,988 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:27:30,989 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:28:09,390 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:28:09,390 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:28:31,312 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:28:31,313 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:29:09,763 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:29:09,764 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:29:31,709 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:29:31,709 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:30:10,183 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:30:10,183 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:31:10,550 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:31:10,550 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:32:10,944 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:32:10,945 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:33:11,364 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:33:11,365 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:34:11,726 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:34:11,726 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:35:12,147 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:35:12,147 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:36:12,431 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:36:12,432 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:37:12,792 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:37:12,793 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:38:13,155 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:38:13,156 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:39:13,857 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:39:13,857 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:40:14,145 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:40:14,145 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:41:14,591 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:41:14,591 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:42:15,235 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:42:15,236 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:43:15,650 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:43:15,651 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:44:16,080 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:44:16,081 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:45:16,432 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:45:16,433 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:46:16,824 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:46:16,824 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:47:17,264 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:47:17,264 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:48:17,826 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:48:17,827 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:49:18,195 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:49:18,195 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:50:18,570 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:50:18,571 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:51:19,021 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:51:19,022 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:52:19,323 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:52:19,324 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:53:19,821 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:53:19,822 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:54:20,280 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:54:20,281 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:55:20,769 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:55:20,770 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:56:21,512 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:56:21,513 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:57:21,694 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:57:21,694 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:58:21,851 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:58:21,851 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-05 23:59:22,045 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-05 23:59:22,045 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:00:22,229 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:00:22,229 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:01:22,370 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:01:22,371 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:02:23,278 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:02:23,280 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:03:23,528 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:03:23,528 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:04:23,710 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:04:23,710 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:05:23,898 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:05:23,898 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:06:24,070 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:06:24,070 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:07:24,262 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:07:24,262 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:08:24,475 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:08:24,475 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:09:24,684 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:09:24,684 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:10:24,892 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:10:24,893 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:11:25,055 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:11:25,056 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:12:25,233 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:12:25,233 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:13:25,413 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:13:25,414 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:14:25,606 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:14:25,606 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:15:26,552 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:15:26,552 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:16:26,767 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:16:26,767 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:17:27,692 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:17:27,694 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:18:27,931 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:18:27,931 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:19:28,101 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:19:28,101 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:20:28,722 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:20:28,722 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:21:28,917 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:21:28,917 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:22:29,072 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:22:29,073 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:23:29,265 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:23:29,265 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:24:29,445 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:24:29,445 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:25:29,630 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:25:29,631 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:26:29,836 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:26:29,837 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:27:30,118 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:27:30,119 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:28:30,323 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:28:30,323 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:29:30,500 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:29:30,501 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:30:30,690 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:30:30,690 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:31:30,915 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:31:30,915 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:32:31,909 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:32:31,909 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 00:33:32,150 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 00:33:32,150 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 03:34:02,983 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 03:34:02,984 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 11:30:58,834 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 11:30:58,835 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 11:31:59,860 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 11:31:59,861 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 11:33:00,341 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 11:33:00,342 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 11:34:01,084 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 11:34:01,085 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 11:35:01,524 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 11:35:01,524 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 11:36:01,906 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 11:36:01,907 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 11:37:11,198 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 11:37:11,199 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 11:38:11,665 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 11:38:11,665 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 11:39:12,071 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 11:39:12,072 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 11:40:12,447 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 11:40:12,447 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 14:12:36,650 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 14:12:36,650 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 14:13:37,087 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 14:13:37,087 - ApprovalProcessor - INFO - Starting Approval Processor
+2026-03-06 14:14:37,370 - ApprovalProcessor - INFO - Loaded 13 processed approval IDs
+2026-03-06 14:14:37,370 - ApprovalProcessor - INFO - Starting Approval Processor

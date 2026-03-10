@@ -1,0 +1,352 @@
+[
+  {
+    "timestamp": "2026-03-09T21:16:43.969101",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Suhail Khan <sc3078745@gmail.com>",
+    "parameters": {
+      "subject": "request for send invoice",
+      "gmail_id": "19cd3552e06555c7",
+      "priority": "high"
+    },
+    "result": "success",
+    "file_created": "..\\Needs_Action\\email\\EMAIL_19cd3552e06555c7.md"
+  },
+  {
+    "timestamp": "2026-03-09T21:16:44.573260",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Indeed <alert@indeed.com>",
+    "parameters": {
+      "subject": "Full Stack Developer at All-Star Technology and 8 more front end developer jobs in Karachi for you!",
+      "gmail_id": "19cd2f87cd5a4521",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "..\\Needs_Action\\email\\EMAIL_19cd2f87cd5a4521.md"
+  },
+  {
+    "timestamp": "2026-03-09T21:16:45.023169",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Sophia from Studyportals <no-reply@accounts.studyportalsmail.com>",
+    "parameters": {
+      "subject": "online, you could be eligible for these studies and scholarships!",
+      "gmail_id": "19cd2c82397e7820",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "..\\Needs_Action\\email\\EMAIL_19cd2c82397e7820.md"
+  },
+  {
+    "timestamp": "2026-03-09T21:16:45.479559",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Job alerts from Google <notify-noreply@google.com>",
+    "parameters": {
+      "subject": "2 new jobs for \u2018full stack developer jobs in karachi \u2019 - 8 Mar",
+      "gmail_id": "19ccfb57917edb89",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "..\\Needs_Action\\email\\EMAIL_19ccfb57917edb89.md"
+  },
+  {
+    "timestamp": "2026-03-09T21:16:45.893490",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Indeed <alert@indeed.com>",
+    "parameters": {
+      "subject": "1 new junior front end developer job in Karachi Shahra-E-Faisal",
+      "gmail_id": "19ccfb2082aa8e3f",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "..\\Needs_Action\\email\\EMAIL_19ccfb2082aa8e3f.md"
+  },
+  {
+    "timestamp": "2026-03-09T21:16:46.385289",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Indeed <alert@indeed.com>",
+    "parameters": {
+      "subject": "MERN Stack Developer at Murstack Private Limited and 6 more front end developer jobs in Karachi for you!",
+      "gmail_id": "19ccfa707053762a",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "..\\Needs_Action\\email\\EMAIL_19ccfa707053762a.md"
+  },
+  {
+    "timestamp": "2026-03-09T21:16:46.802496",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Discord <noreply@discord.com>",
+    "parameters": {
+      "subject": "asharibali mentioned you in GIAIC",
+      "gmail_id": "19ccf1409866359e",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "..\\Needs_Action\\email\\EMAIL_19ccf1409866359e.md"
+  },
+  {
+    "timestamp": "2026-03-09T21:16:47.315975",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Indeed <alert@indeed.com>",
+    "parameters": {
+      "subject": "1 new junior front end developer job in Karachi",
+      "gmail_id": "19cce1592bb00393",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "..\\Needs_Action\\email\\EMAIL_19cce1592bb00393.md"
+  },
+  {
+    "timestamp": "2026-03-09T21:16:47.723483",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Indeed <alert@indeed.com>",
+    "parameters": {
+      "subject": "Customer Service Associate- No Sales, No Target at Ace Marketing and 1 more job for you!",
+      "gmail_id": "19ccdcc2515efeef",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "..\\Needs_Action\\email\\EMAIL_19ccdcc2515efeef.md"
+  },
+  {
+    "timestamp": "2026-03-09T21:16:48.126751",
+    "action_type": "email_received",
+    "actor": "gmail_watcher",
+    "target": "Job alerts from Google <notify-noreply@google.com>",
+    "parameters": {
+      "subject": "5 new jobs for \u2018full stack developer jobs in karachi \u2019 - 7 Mar",
+      "gmail_id": "19cca843711b3004",
+      "priority": "normal"
+    },
+    "result": "success",
+    "file_created": "..\\Needs_Action\\email\\EMAIL_19cca843711b3004.md"
+  },
+  {
+    "timestamp": "2026-03-09T21:18:28.134155",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cd3552e06555c7.md"
+    ],
+    "parameters": {
+      "files_count": 1,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-09T21:23:30.368414",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cca843711b3004.md",
+      "EMAIL_19ccdcc2515efeef.md",
+      "EMAIL_19cce1592bb00393.md",
+      "EMAIL_19ccf1409866359e.md",
+      "EMAIL_19ccfa707053762a.md",
+      "EMAIL_19ccfb2082aa8e3f.md",
+      "EMAIL_19ccfb57917edb89.md",
+      "EMAIL_19cd2c82397e7820.md",
+      "EMAIL_19cd2f87cd5a4521.md"
+    ],
+    "parameters": {
+      "files_count": 9,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-09T21:23:31.330554",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_1 new junior front end develop_20260309_212331.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-09T21:23:31.393791",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_asharibali mentioned you in GI_20260309_212331.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-09T21:23:31.461407",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_MERN Stack Developer at Mursta_20260309_212331.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-09T21:23:31.532173",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_1 new junior front end develop_20260309_212331.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-09T21:23:31.607492",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_online you could be eligible f_20260309_212331.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-09T21:23:31.691698",
+    "action_type": "approval_created_from_email",
+    "actor": "approval_creator",
+    "target": "unknown",
+    "parameters": {
+      "task_type": "unknown",
+      "approval_file": "C:\\Users\\Pcw\\OneDrive\\Desktop\\hacatoon-0\\Personal_AI_Employee_FTEs\\AI_Employee_Vault\\Pending_Approval\\APPROVAL_email_Full Stack Developer at All-St_20260309_212331.md"
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-09T22:38:06.805341",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cc3fd4222409a6.md",
+      "EMAIL_19cc4804f089be93.md",
+      "EMAIL_19cc4ff258a3c49e.md",
+      "EMAIL_19cc55db0cca238b.md",
+      "EMAIL_19cc89b7461ee84f.md",
+      "EMAIL_19cc9589e7ec177d.md",
+      "EMAIL_19cc9e82c5adfb91.md",
+      "EMAIL_19cca17384c05ad1.md",
+      "EMAIL_19cd36cabf2bdaf6.md",
+      "EMAIL_19cd3ab433a6c975.md"
+    ],
+    "parameters": {
+      "files_count": 10,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-09T22:42:28.386028",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19cb59064e391ca6.md",
+      "EMAIL_19cb776f6b078895.md",
+      "EMAIL_19cb7a1ca5fbec11.md",
+      "EMAIL_19cb911911f1de6f.md",
+      "EMAIL_19cb9608898c0c61.md",
+      "EMAIL_19cba6a08bcadd23.md",
+      "EMAIL_19cc362b248947bd.md",
+      "EMAIL_19cc3b187c58d86e.md",
+      "EMAIL_19cc3e632d34f318.md",
+      "EMAIL_19cc3f2b832db6d8.md"
+    ],
+    "parameters": {
+      "files_count": 10,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-09T22:48:51.939499",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19c9f4ce7e2a5e0e.md",
+      "EMAIL_19c9f8c26dc8bcf7.md",
+      "EMAIL_19c9ff0f6de6962f.md",
+      "EMAIL_19ca0c7af7d709bb.md",
+      "EMAIL_19ca0e0475bedaf4.md",
+      "EMAIL_19ca3dda7aaf90d9.md",
+      "EMAIL_19ca50c7a6053699.md",
+      "EMAIL_19ca5b9d3d0c35de.md",
+      "EMAIL_19ca5f1771253135.md",
+      "EMAIL_19ca908ba78dcffe.md",
+      "EMAIL_19ca9b16b6207f45.md",
+      "EMAIL_19cab19f4727aaeb.md",
+      "EMAIL_19cac076b7aeabed.md",
+      "EMAIL_19cae33ce5fff3bf.md",
+      "EMAIL_19caf5838c94a601.md",
+      "EMAIL_19cb04052594f9de.md",
+      "EMAIL_19cb17386d141542.md",
+      "EMAIL_19cb267ee5b0e2f8.md",
+      "EMAIL_19cb40bfd44bce27.md",
+      "EMAIL_19cb489f18bc34e7.md"
+    ],
+    "parameters": {
+      "files_count": 20,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-09T22:52:30.507141",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19c912f7bc0bce06.md",
+      "EMAIL_19c952d4a4dc3dc2.md",
+      "EMAIL_19c9672dc77c7688.md",
+      "EMAIL_19c9a1c81e483c31.md",
+      "EMAIL_19c9b604442a1242.md",
+      "EMAIL_19c9b8f7e630c84e.md",
+      "EMAIL_19c9ba14f8a19cd3.md",
+      "EMAIL_19c9c67e19bf854e.md",
+      "EMAIL_19c9e791e3cf416b.md",
+      "EMAIL_19c9eb2a31eb4916.md"
+    ],
+    "parameters": {
+      "files_count": 10,
+      "dry_run": false
+    },
+    "result": "success"
+  },
+  {
+    "timestamp": "2026-03-09T22:58:23.282879",
+    "action_type": "auto_execute",
+    "actor": "auto_executor",
+    "target": [
+      "EMAIL_19c87204186b9728.md",
+      "EMAIL_19c883d2317d7725.md",
+      "EMAIL_19c8ac10006febfa.md",
+      "EMAIL_19c8bd19e7a45fa8.md",
+      "EMAIL_19c8c5d14ccd4cc2.md",
+      "EMAIL_19c8ca1d648ec06a.md",
+      "EMAIL_19c8d1587dd10d5f.md",
+      "EMAIL_19c8ea8b4bd18090.md",
+      "EMAIL_19c907d6d6228d00.md",
+      "EMAIL_19c90d43a49270aa.md"
+    ],
+    "parameters": {
+      "files_count": 10,
+      "dry_run": false
+    },
+    "result": "success"
+  }
+]
