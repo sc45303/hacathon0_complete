@@ -1,2 +1,5 @@
 2026-03-05 23:05:50,454 - TwitterPoster - WARNING - Twitter credentials not found
 2026-03-05 23:05:50,454 - TwitterPoster - ERROR - No Twitter credentials available
+2026-03-29 22:57:06,075 - TwitterPoster - WARNING - Twitter credentials not found
+2026-03-29 22:57:06,077 - TwitterPoster - ERROR - No Twitter credentials available
+2026-03-29 22:57:06,247 - TwitterPoster - INFO - Generated business_update tweet (132 chars)

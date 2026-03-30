@@ -12,9 +12,10 @@
 **Show:** Title screen with project name
 
 **Say:**
-> "Hi, I'm presenting my Silver Tier AI Employee for Hackathon 0. This autonomous agent manages emails and social media 24/7 with human-in-the-loop approval workflow."
+"Hi, I'm presenting my Silver Tier AI Employee for Hackathon 0. This autonomous agent manages emails and social media 24/7 with human-in-the-loop approval workflow."
 
 **Show on screen:**
+
 - Project name
 - Your name
 - Tier: Silver
@@ -26,28 +27,31 @@
 **Show:** Terminal running Gmail watcher diagnostic
 
 **Commands:**
+
 ```bash
 cd AI_Employee_Vault/scripts
 python gmail_watcher_enhanced.py --diagnostic
 ```
 
 **Say:**
-> "First, let me show you the enhanced Gmail watcher. It monitors my inbox every 2 minutes and creates detailed action files with AI suggestions."
+"First, let me show you the enhanced Gmail watcher. It monitors my inbox every 2 minutes and creates detailed action files with AI suggestions."
 
 **Show results:**
+
 ```
 Found 10 new emails
 Created: EMAIL_*.md (10 files)
 ```
 
 **Open one email file and show:**
+
 - Email content
 - AI suggestions (priority, category)
 - User options (AUTO_REPLY, MANUAL_REPLY, CUSTOM_REPLY)
 - AI-suggested reply
 
 **Say:**
-> "Each email file includes AI analysis, suggested replies, and three response options for the user to select."
+"Each email file includes AI analysis, suggested replies, and three response options for the user to select."
 
 ---
 
@@ -56,14 +60,16 @@ Created: EMAIL_*.md (10 files)
 **Show:** Qwen CLI command
 
 **Commands:**
+
 ```bash
 python qwen_employee.py "Send email to your-email@gmail.com about Demo Test with message This email demonstrates the AI Employee workflow"
 ```
 
 **Say:**
-> "Now I'll send an email using Qwen CLI. Watch the complete workflow."
+"Now I'll send an email using Qwen CLI. Watch the complete workflow."
 
 **Show workflow:**
+
 1. ✅ Task created in Inbox/
 2. ✅ Qwen processes (run `python qwen_reasoning_loop.py --run-once`)
 3. ✅ Plan created in Plans/
@@ -71,9 +77,10 @@ python qwen_employee.py "Send email to your-email@gmail.com about Demo Test with
 5. ✅ Show draft with correct to/subject fields
 
 **Say:**
-> "Qwen created a plan and email draft. Now I need to approve it."
+"Qwen created a plan and email draft. Now I need to approve it."
 
 **Approve and send:**
+
 ```bash
 # Move to Approved
 move Pending_Approval\EMAIL_DRAFT_*.md Approved\
@@ -83,13 +90,14 @@ python approval_workflow.py --run-once
 ```
 
 **Show result:**
+
 ```
 [GMAIL] Email sent to your-email@gmail.com
 [GMAIL] Message ID: <show-message-id>
 ```
 
 **Say:**
-> "Email sent successfully via Gmail API! Let me verify in Gmail."
+"Email sent successfully via Gmail API! Let me verify in Gmail."
 
 **Open Gmail Sent folder and show email**
 
@@ -100,19 +108,22 @@ python approval_workflow.py --run-once
 **Show:** Create manual LinkedIn post
 
 **Commands:**
+
 ```bash
 python linkedin_scheduler_enhanced.py --manual "🚀 Demo: AI Employee Silver Tier! Automated email and social media management with human approval. #AI #Automation #Hackathon"
 ```
 
 **Say:**
-> "Now let's post to LinkedIn. I'll create a manual post for immediate publishing."
+"Now let's post to LinkedIn. I'll create a manual post for immediate publishing."
 
 **Show workflow:**
+
 1. ✅ Post created in LinkedIn/Manual/
 2. ✅ Move to Pending_Approval/
 3. ✅ Show post content
 
 **Approve and post:**
+
 ```bash
 # Move for processing
 move LinkedIn\Manual\*.md Pending_Approval\
@@ -128,11 +139,13 @@ python approval_workflow.py --run-once
 ```
 
 **Show result:**
+
 ```
 [LINKEDIN] Posted: https://www.linkedin.com/feed/update/urn:li:share:XXXXXXXXX
 ```
 
 **Say:**
+
 > "Post published! Let me verify on LinkedIn."
 
 **Open LinkedIn and show live post**
@@ -144,6 +157,7 @@ python approval_workflow.py --run-once
 **Show:** `SILVER_TIER_COMPLETE.md` file
 
 **Say:**
+
 > "Let me walk through all 8 Silver Tier requirements and how they're met."
 
 **Show checklist:**
@@ -189,9 +203,11 @@ python approval_workflow.py --run-once
 **Show:** README.md architecture section
 
 **Say:**
+
 > "The architecture follows a 3-layer design: Watchers → Qwen Reasoning → Actions, with human approval at every critical step."
 
 **Show diagram:**
+
 ```
 Watchers (Gmail, LinkedIn)
     ↓
@@ -213,15 +229,18 @@ Logs (audit trail)
 **Show:** Logs folder
 
 **Commands:**
+
 ```bash
 dir Logs\*.jsonl
 type Logs\2026-03-09.jsonl | findstr "email_sent"
 ```
 
 **Say:**
+
 > "Every action is logged with timestamp, actor, parameters, and result. This ensures complete transparency and auditability."
 
 **Show log entry:**
+
 ```json
 {
   "timestamp": "2026-03-09T23:12:28Z",
@@ -238,7 +257,9 @@ type Logs\2026-03-09.jsonl | findstr "email_sent"
 **Show:** Dashboard.md
 
 **Say:**
+
 > "In summary, my Silver Tier AI Employee:
+>
 > - ✅ Monitors Gmail and LinkedIn 24/7
 > - ✅ Sends emails and posts to LinkedIn via official APIs
 > - ✅ Requires human approval for all actions
@@ -248,6 +269,7 @@ type Logs\2026-03-09.jsonl | findstr "email_sent"
 > All features are tested and working with real email sending and LinkedIn posting. Thank you!"
 
 **Show final screen:**
+
 - Project name
 - Tier: Silver
 - Status: ✅ Complete
@@ -289,12 +311,14 @@ type Logs\2026-03-09.jsonl | findstr "email_sent"
 ### **Recommended:**
 
 **OBS Studio** (Free, Open Source)
+
 - Download: https://obsproject.com/
 - Records screen + audio
 - Easy to use
 - High quality
 
 **Settings:**
+
 - Resolution: 1920x1080 (1080p)
 - Frame rate: 30 fps
 - Audio: 128 kbps or higher
@@ -303,6 +327,7 @@ type Logs\2026-03-09.jsonl | findstr "email_sent"
 ### **Alternative:**
 
 **Loom** (Free tier available)
+
 - Browser extension
 - Quick recording
 - Auto-upload
@@ -311,16 +336,16 @@ type Logs\2026-03-09.jsonl | findstr "email_sent"
 
 ## ⏱ TIMING GUIDE
 
-| Segment | Duration | Cumulative |
-|---------|----------|------------|
-| Introduction | 0:30 | 0:30 |
-| Gmail Watcher | 1:30 | 2:00 |
-| Email Sending | 2:00 | 4:00 |
-| LinkedIn Posting | 2:00 | 6:00 |
-| Silver Tier Features | 2:00 | 8:00 |
-| Architecture | 1:00 | 9:00 |
-| Audit Trail | 0:30 | 9:30 |
-| Conclusion | 0:30 | 10:00 |
+| Segment              | Duration | Cumulative |
+| -------------------- | -------- | ---------- |
+| Introduction         | 0:30     | 0:30       |
+| Gmail Watcher        | 1:30     | 2:00       |
+| Email Sending        | 2:00     | 4:00       |
+| LinkedIn Posting     | 2:00     | 6:00       |
+| Silver Tier Features | 2:00     | 8:00       |
+| Architecture         | 1:00     | 9:00       |
+| Audit Trail          | 0:30     | 9:30       |
+| Conclusion           | 0:30     | 10:00      |
 
 **Total:** 10 minutes maximum
 
@@ -346,6 +371,6 @@ type Logs\2026-03-09.jsonl | findstr "email_sent"
 
 ---
 
-*Demo Video Recording Guide*  
-*Hackathon 0 - Silver Tier*  
-*AI Employee FTE*
+_Demo Video Recording Guide_  
+_Hackathon 0 - Silver Tier_  
+_AI Employee FTE_

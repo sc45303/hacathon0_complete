@@ -4,35 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "c561bf9300b9bcd7",
+        "id": "399a8adefe87aacc",
         "type": "tabs",
         "children": [
           {
-            "id": "3f5d26d98fc0b074",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
-            }
-          },
-          {
-            "id": "dbc7ce4cf73c0b99",
+            "id": "35c5b46aba4055a6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SIMPLE_EXPLANATION.md",
+                "file": "START_HERE.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "SIMPLE_EXPLANATION"
+              "title": "START_HERE"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -89,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 264.5
+    "width": 200
   },
   "right": {
     "id": "3c82e0be3ee87ee3",
@@ -194,43 +183,45 @@
       "bases:Create new base": false
     }
   },
-  "active": "dbc7ce4cf73c0b99",
+  "active": "35c5b46aba4055a6",
   "lastOpenFiles": [
-    "EXECUTION_SUCCESS_REPORT.md",
-    "Done/approvals/LINKEDIN_REAL_TEST_20260308_011500.md",
-    "Done/approvals/EMAIL_REAL_TEST_20260308_011500.md",
-    "Approved/EMAIL_REAL_TEST_20260308_011500.md",
-    "Approved/LINKEDIN_REAL_TEST_20260308_011500.md",
-    "REAL_API_TEST_GUIDE.md",
-    "Pending_Approval/LINKEDIN_REAL_TEST_20260308_011500.md",
-    "Pending_Approval/EMAIL_REAL_TEST_20260308_011500.md",
-    "REAL_API_INTEGRATION_COMPLETE.md",
-    "scripts/__pycache__/gmail_send_real.cpython-313.pyc",
-    "scripts/gmail_send_real.py",
-    "AUTOMATION_EXECUTION_REPORT.md",
-    "Done/rejected/APPROVAL_email_testing replying email_20260304_224142.md",
-    "Done/rejected/APPROVAL_email_Test Automation - Reply Needed_20260304_224142.md",
-    "Done/rejected/APPROVAL_email_Test Email Sending_20260304_224142.md",
-    "Done/rejected",
-    "Done/approvals/LINKEDIN_POST_20260308_003354.md",
-    "Done/approvals/LINKEDIN_POST_20260307_211740.md",
-    "Done/approvals/LINKEDIN_20260307_233427.md",
-    "Done/approvals/EMAIL_DRAFT_20260307_211456.md",
-    "Done/approvals/APPROVAL_20260308_003355.md",
-    "Done/approvals/APPROVAL_20260308_003354.md",
-    "Approved/LINKEDIN_POST_20260308_003354.md",
-    "Approved/EMAIL_DRAFT_20260307_211456.md",
-    "Approved/APPROVAL_20260308_003355.md",
-    "Approved/APPROVAL_20260308_003354.md",
-    "Done/LINKEDIN_REQ_20260308_002414.md",
-    "Pending_Approval/APPROVAL_20260308_003355.md",
-    "Pending_Approval/LINKEDIN_POST_20260308_003355.md",
-    "Logs/2026-03-08.jsonl",
-    "Inbox/test_file_automation.txt",
-    "linkedin/sessions/session.json",
-    "Logs/linkedin/linkedin_2026-03-07.log",
-    "Inbox/document.txt",
-    "Needs_Action/document.txt",
-    "Done/files"
+    "Pending_Approval/2026-03-30_post.md",
+    "linkedin/scheduled/2026-04-05_post.md",
+    "Approved/APPROVAL_email_Your quick guide to whats new _20260329_230006.md",
+    "Approved/APPROVAL_email_Software Developer at Contour _20260329_230007.md",
+    "Approved/APPROVAL_email_No Subject_20260329_230007.md",
+    "Approved/APPROVAL_email_Machine embroidery digitizer a_20260329_230007.md",
+    "Approved/APPROVAL_email_Junior SQA Engineer at Beyond _20260329_230007.md",
+    "Approved/APPROVAL_email_Automatic compute cache prewar_20260329_230006.md",
+    "Approved/APPROVAL_email_asharibali mentioned you in GI_20260329_230006.md",
+    "Approved/APPROVAL_email_ Suhail heres one less reason _20260329_230007.md",
+    "Approved/2026-03-29_post.md",
+    "Approved/2026-03-21_post.md",
+    "Approved/2026-03-20_post.md",
+    "Approved/2026-03-19_post.md",
+    "Approved/2026-03-18_post.md",
+    "Approved/2026-03-17_post.md",
+    "Approved/2026-03-16_post.md",
+    "FACEBOOK_COMPLETE_WORKFLOW.md",
+    "TOKEN_EXPIRED_SOLUTION.md",
+    "scripts/facebook_workflow_test.py",
+    "scripts/facebook_send_reply_real.py",
+    "Done/social/facebook_reply_20260328_205846_K7xJRA.md",
+    "Done/social/facebook_reply_20260328_205846_iXv6Pg.md",
+    "Done/social/facebook_reply_20260328_205846_205806.md",
+    "Done/social/facebook_reply_20260328_205846_0MGifQ.md",
+    "Needs_Action/social/FACEBOOK_MESSAGE_20260328-_205806.md",
+    "Pending_Approval/facebook_reply_20260328_205846_205806.md",
+    "Pending_Approval/facebook_reply_20260328_205846_K7xJRA.md",
+    "scripts/test_facebook_24h.py",
+    "scripts/get_page_token.py",
+    "scripts/test_facebook_token.py",
+    "Logs/facebook_instagram_watcher.log",
+    "Needs_Action/social",
+    "credentials/facebook_config.json",
+    "Logs/ralph_loop.log",
+    "In_Progress",
+    "Untitled 1.canvas",
+    "Untitled.canvas"
   ]
 }

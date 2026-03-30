@@ -2951,3 +2951,30 @@
 2026-03-09 21:16:47,294 - GmailWatcher - INFO - Created action file: EMAIL_19cce1592bb00393.md
 2026-03-09 21:16:47,698 - GmailWatcher - INFO - Created action file: EMAIL_19ccdcc2515efeef.md
 2026-03-09 21:16:48,080 - GmailWatcher - INFO - Created action file: EMAIL_19cca843711b3004.md
+2026-03-29 21:15:13,394 - GmailWatcher - INFO - Loaded 40 processed email IDs from cache
+2026-03-29 21:15:13,396 - GmailWatcher - INFO - Starting Gmail Watcher
+2026-03-29 21:15:13,432 - GmailWatcher - INFO - Loaded existing Gmail token
+2026-03-29 21:15:13,910 - GmailWatcher - WARNING - Token refresh failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})
+2026-03-29 21:15:13,912 - GmailWatcher - INFO - Starting OAuth flow...
+2026-03-29 22:55:42,246 - GmailWatcher - INFO - Loaded 40 processed email IDs from cache
+2026-03-29 22:55:42,247 - GmailWatcher - INFO - Starting Gmail Watcher
+2026-03-29 22:55:42,260 - GmailWatcher - INFO - Loaded existing Gmail token
+2026-03-29 22:55:42,859 - GmailWatcher - WARNING - Token refresh failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})
+2026-03-29 22:55:42,862 - GmailWatcher - INFO - Starting OAuth flow...
+2026-03-29 22:56:07,224 - GmailWatcher - INFO - Saved new Gmail token
+2026-03-29 22:56:07,411 - GmailWatcher - INFO - Gmail API service initialized
+2026-03-29 22:56:09,655 - GmailWatcher - INFO - Connected to Gmail as: sc3078745@gmail.com
+2026-03-29 22:56:09,655 - GmailWatcher - INFO - Checking for emails every 120 seconds
+2026-03-29 22:56:10,322 - GmailWatcher - INFO - Found 10 new emails
+2026-03-29 22:56:10,714 - GmailWatcher - INFO - Created action file: EMAIL_19d3a783121b082e.md
+2026-03-29 22:56:11,228 - GmailWatcher - INFO - Created action file: EMAIL_19d3a34ca62e4416.md
+2026-03-29 22:56:12,085 - GmailWatcher - INFO - Created action file: EMAIL_19d38f59f981d7d1.md
+2026-03-29 22:56:12,492 - GmailWatcher - INFO - Created action file: EMAIL_19d38d96670c9870.md
+2026-03-29 22:56:13,019 - GmailWatcher - INFO - Created action file: EMAIL_19d3567b2acf2187.md
+2026-03-29 22:56:13,475 - GmailWatcher - INFO - Created action file: EMAIL_19d331fedc36b2f7.md
+2026-03-29 22:56:13,859 - GmailWatcher - INFO - Created action file: EMAIL_19d329b074f1832c.md
+2026-03-29 22:56:14,246 - GmailWatcher - INFO - Created action file: EMAIL_19d311e6d78080db.md
+2026-03-29 22:56:14,619 - GmailWatcher - INFO - Created action file: EMAIL_19d30f9af8e9ab35.md
+2026-03-29 22:56:15,021 - GmailWatcher - INFO - Created action file: EMAIL_19d30f118924b46b.md
+2026-03-29 22:56:15,067 - GmailWatcher - INFO - Single run complete
+2026-03-29 22:56:15,068 - GmailWatcher - INFO - Gmail Watcher shutdown complete

@@ -100,3 +100,158 @@
 2026-03-09 22:54:57,047 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c8ac10006febfa.md
 2026-03-09 22:54:57,558 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c883d2317d7725.md
 2026-03-09 22:54:58,070 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c87204186b9728.md
+2026-03-11 21:35:39,275 - EnhancedGmailWatcher - INFO - Loaded 80 processed email IDs from cache
+2026-03-11 21:35:39,277 - EnhancedGmailWatcher - INFO - Starting Enhanced Gmail Watcher
+2026-03-11 21:35:40,005 - EnhancedGmailWatcher - INFO - Refreshed Gmail token
+2026-03-11 21:35:40,008 - EnhancedGmailWatcher - INFO - Saved Gmail token
+2026-03-11 21:35:40,107 - EnhancedGmailWatcher - INFO - Connected to Gmail as: Unknown
+2026-03-11 21:35:40,111 - EnhancedGmailWatcher - INFO - Checking for emails every 120 seconds
+2026-03-11 21:35:46,651 - EnhancedGmailWatcher - INFO - Found 10 new emails
+2026-03-11 21:35:46,657 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19cdd317d610fc88.md
+2026-03-11 21:35:47,476 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19cdd255196fe90e.md
+2026-03-11 21:35:47,985 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19cdc1a4d530e390.md
+2026-03-11 21:35:48,488 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19cda651abf1c92c.md
+2026-03-11 21:35:49,008 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19cda24e03b03515.md
+2026-03-11 21:35:49,518 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19cd9053590aaf4b.md
+2026-03-11 21:35:50,019 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19cd8a6e9d8f1d95.md
+2026-03-11 21:35:50,542 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19cd878e7a753463.md
+2026-03-11 21:35:51,025 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19cd85fa9b2c5f13.md
+2026-03-11 21:35:51,569 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19cd84b1e4e54f4b.md
+2026-03-11 21:35:52,046 - EnhancedGmailWatcher - INFO - Sleeping for 120 seconds
+2026-03-11 21:37:56,294 - EnhancedGmailWatcher - INFO - Found 10 new emails
+2026-03-11 21:37:56,302 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19cddc2cbc790251.md
+2026-03-11 21:37:56,865 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19cd8466cb210e97.md
+2026-03-11 21:37:57,765 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19cd8144d2c209b4.md
+2026-03-11 21:37:58,255 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19cd7f26445e196f.md
+2026-03-11 21:37:58,797 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19cd693d8f544071.md
+2026-03-11 21:37:59,361 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19cd4dbd66ba1ef2.md
+2026-03-11 21:37:59,851 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19cd42fcab528130.md
+2026-03-11 21:38:00,356 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c86ab3e3ce47f3.md
+2026-03-11 21:38:00,865 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c86526dcc33870.md
+2026-03-11 21:38:01,387 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c82904b78e9f50.md
+2026-03-11 21:38:01,874 - EnhancedGmailWatcher - INFO - Sleeping for 120 seconds
+2026-03-11 21:40:06,320 - EnhancedGmailWatcher - INFO - Found 10 new emails
+2026-03-11 21:40:06,328 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c81576f31eec6f.md
+2026-03-11 21:40:06,866 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c811270c9f844c.md
+2026-03-11 21:40:07,370 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c7ef2821a71ab4.md
+2026-03-11 21:40:07,849 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c7dc81d1cd0f64.md
+2026-03-11 21:40:08,398 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c7d388737e2d58.md
+2026-03-11 21:40:08,906 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c7bff2c2ce0b10.md
+2026-03-11 21:40:09,380 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c79e288552747d.md
+2026-03-11 21:40:09,930 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c7932f4ac4ed30.md
+2026-03-11 21:40:10,445 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c789efc7370098.md
+2026-03-11 21:40:10,961 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c76a556f87da71.md
+2026-03-11 21:40:11,455 - EnhancedGmailWatcher - INFO - Sleeping for 120 seconds
+2026-03-11 21:42:15,705 - EnhancedGmailWatcher - INFO - Found 10 new emails
+2026-03-11 21:42:15,715 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c75df9169e5f2a.md
+2026-03-11 21:42:16,219 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c75492596ca098.md
+2026-03-11 21:42:16,742 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c747099c880677.md
+2026-03-11 21:42:17,220 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c73ead1c8a94d6.md
+2026-03-11 21:42:17,718 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c73a747d34dce2.md
+2026-03-11 21:42:18,204 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c73829b69e70e2.md
+2026-03-11 21:42:18,679 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c72c88c22f8012.md
+2026-03-11 21:42:19,198 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c71c7efec500f9.md
+2026-03-11 21:42:19,693 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c718a54bcbbddc.md
+2026-03-11 21:42:20,178 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c701b8a3acc67a.md
+2026-03-11 21:42:20,652 - EnhancedGmailWatcher - INFO - Sleeping for 120 seconds
+2026-03-11 21:44:25,219 - EnhancedGmailWatcher - INFO - Found 10 new emails
+2026-03-11 21:44:25,226 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c6f89d3d9419e3.md
+2026-03-11 21:44:25,835 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c6ec94ddc64bcd.md
+2026-03-11 21:44:26,345 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c6e3a849ee269b.md
+2026-03-11 21:44:26,855 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c6df9263336534.md
+2026-03-11 21:44:27,369 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c6d7c9e96d5dbf.md
+2026-03-11 21:44:27,986 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c6d2e960ed22c3.md
+2026-03-11 21:44:28,496 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c6d03e62310939.md
+2026-03-11 21:44:28,958 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c6cbd34cf8d7c4.md
+2026-03-11 21:44:29,522 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c6c9a1a1932873.md
+2026-03-11 21:44:29,999 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c6c712acf978dc.md
+2026-03-11 21:44:30,480 - EnhancedGmailWatcher - INFO - Sleeping for 120 seconds
+2026-03-11 21:46:34,765 - EnhancedGmailWatcher - INFO - Found 10 new emails
+2026-03-11 21:46:34,778 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c6c5a840550bf1.md
+2026-03-11 21:46:35,286 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c6beb81c515a5e.md
+2026-03-11 21:46:35,784 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c6bd510db730b2.md
+2026-03-11 21:46:36,246 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c6bcdd6de06f9a.md
+2026-03-11 21:46:36,811 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c6b89b7f6ada06.md
+2026-03-11 21:46:37,322 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c68e307eda65cd.md
+2026-03-11 21:46:37,943 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c68cf777a2418a.md
+2026-03-11 21:46:38,557 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c682ef08efee90.md
+2026-03-11 21:46:39,064 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c666395288e072.md
+2026-03-11 21:46:39,569 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c6524f0eb34e16.md
+2026-03-11 21:46:40,080 - EnhancedGmailWatcher - INFO - Sleeping for 120 seconds
+2026-03-11 21:48:44,701 - EnhancedGmailWatcher - INFO - Found 10 new emails
+2026-03-11 21:48:44,709 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c64376ab861391.md
+2026-03-11 21:48:45,217 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c64087945e3709.md
+2026-03-11 21:48:45,851 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c63a916ad3c1ed.md
+2026-03-11 21:48:46,463 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c6209ed235106f.md
+2026-03-11 21:48:46,961 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c60adb8302ec85.md
+2026-03-11 21:48:47,457 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c5f0e4b90dfc3d.md
+2026-03-11 21:48:47,982 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c5ec155a8e9bee.md
+2026-03-11 21:48:48,497 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c5e82b7a719ffe.md
+2026-03-11 21:48:48,990 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c5dc4e14ccaa38.md
+2026-03-11 21:48:49,496 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c5baeb27c3cd24.md
+2026-03-11 21:48:50,129 - EnhancedGmailWatcher - INFO - Sleeping for 120 seconds
+2026-03-11 21:50:54,172 - EnhancedGmailWatcher - INFO - Found 10 new emails
+2026-03-11 21:50:54,178 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c597d4e2f2f7f6.md
+2026-03-11 21:50:54,662 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c595c586cbf9fb.md
+2026-03-11 21:50:55,151 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c58d8c7b5369e0.md
+2026-03-11 21:50:55,677 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c56f5987d2a5e5.md
+2026-03-11 21:50:56,186 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c553f76177399f.md
+2026-03-11 21:50:56,657 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c5519c20967897.md
+2026-03-11 21:50:57,155 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c54d04d405094f.md
+2026-03-11 21:50:57,682 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c5355cccb3a336.md
+2026-03-11 21:50:58,160 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c513aa51e68dc9.md
+2026-03-11 21:50:58,663 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c4fcc7b8dd2978.md
+2026-03-11 21:50:59,136 - EnhancedGmailWatcher - INFO - Sleeping for 120 seconds
+2026-03-11 21:53:03,668 - EnhancedGmailWatcher - INFO - Found 10 new emails
+2026-03-11 21:53:03,674 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c4fbc379e1d3ab.md
+2026-03-11 21:53:04,165 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c4f995c8687163.md
+2026-03-11 21:53:04,634 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c4f959da9590ad.md
+2026-03-11 21:53:05,117 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c4efef8a482f3a.md
+2026-03-11 21:53:05,577 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c4bdb8371669c8.md
+2026-03-11 21:53:06,052 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c4a3acc0d9aa06.md
+2026-03-11 21:53:06,526 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c48644edb964b2.md
+2026-03-11 21:53:07,063 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c46134f3732828.md
+2026-03-11 21:53:07,541 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c454fafba4045f.md
+2026-03-11 21:53:08,029 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c43957d6d8fb90.md
+2026-03-11 21:53:08,796 - EnhancedGmailWatcher - INFO - Sleeping for 120 seconds
+2026-03-11 21:55:13,265 - EnhancedGmailWatcher - INFO - Found 10 new emails
+2026-03-11 21:55:13,274 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c42ac121b56b98.md
+2026-03-11 21:55:13,739 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c424b8c64aa910.md
+2026-03-11 21:55:14,241 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c41e4552c3d9e6.md
+2026-03-11 21:55:14,755 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c3f9140cf4d3d1.md
+2026-03-11 21:55:15,266 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c3cbdf5a1d138b.md
+2026-03-11 21:55:15,777 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c3c2f509bd3bb8.md
+2026-03-11 21:55:16,291 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c3bb7a47f31ba2.md
+2026-03-11 21:55:16,796 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c3797955d651fc.md
+2026-03-11 21:55:17,284 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c3657a00b13f3b.md
+2026-03-11 21:55:17,825 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c3628ad914085d.md
+2026-03-11 21:55:18,334 - EnhancedGmailWatcher - INFO - Sleeping for 120 seconds
+2026-03-11 22:06:43,864 - EnhancedGmailWatcher - ERROR - Error checking for updates: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-11 22:06:43,865 - EnhancedGmailWatcher - INFO - Sleeping for 120 seconds
+2026-03-11 22:08:48,819 - EnhancedGmailWatcher - INFO - Found 10 new emails
+2026-03-11 22:08:48,831 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c35d987bd373ff.md
+2026-03-11 22:08:49,395 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c3269849bca4b7.md
+2026-03-11 22:08:49,904 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c31b184714f488.md
+2026-03-11 22:08:50,523 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c303c467dbfb59.md
+2026-03-11 22:08:51,136 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c2f2f58aa4f907.md
+2026-03-11 22:08:52,059 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c2f0dbda1e6ab6.md
+2026-03-11 22:08:52,568 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c2d1e0dfdaddc9.md
+2026-03-11 22:08:53,187 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c2b997e6369244.md
+2026-03-11 22:08:53,801 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c2b8e7c2b3120d.md
+2026-03-11 22:08:54,315 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c2aec9ffc113e6.md
+2026-03-11 22:08:54,820 - EnhancedGmailWatcher - INFO - Sleeping for 120 seconds
+2026-03-11 22:56:44,080 - EnhancedGmailWatcher - INFO - Loaded 190 processed email IDs from cache
+2026-03-11 22:56:44,762 - EnhancedGmailWatcher - INFO - Refreshed Gmail token
+2026-03-11 22:56:44,766 - EnhancedGmailWatcher - INFO - Saved Gmail token
+2026-03-11 22:56:44,930 - EnhancedGmailWatcher - INFO - Connected to Gmail as: Unknown
+2026-03-11 22:56:51,930 - EnhancedGmailWatcher - INFO - Found 10 new emails
+2026-03-11 22:56:51,973 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c27f7ad3488a0f.md
+2026-03-11 22:56:52,583 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c265cfade555c5.md
+2026-03-11 22:56:53,129 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c22e168c805166.md
+2026-03-11 22:56:53,602 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c22d07bbd8f101.md
+2026-03-11 22:56:54,130 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c21bcdd0ab75f2.md
+2026-03-11 22:56:54,610 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c1fbe2bec9d1b3.md
+2026-03-11 22:56:55,099 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c1da9cdacffa23.md
+2026-03-11 22:56:55,701 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c1a8589a5de781.md
+2026-03-11 22:56:56,170 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c1740c3f7b690c.md
+2026-03-11 22:56:56,686 - EnhancedGmailWatcher - INFO - Created enhanced email file: EMAIL_19c14ff06bddc9c0.md
